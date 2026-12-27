@@ -11,8 +11,8 @@ on:
   workflow_dispatch:
     inputs:
       subset:
-        description: "full, lum or extra"
-        default: "extra"
+        description: "full, lum, extra or pos"
+        default: "full"
 permissions:
   contents: write
 concurrency:
@@ -27,7 +27,7 @@ jobs:
       - name: Capture
         run: |
           set -o pipefail
-          SUBSET=${{ github.event_name == 'push' && 'pos' || inputs.subset }} bash scripts/ci.sh 2>&1 | tee ci.log
+          SUBSET=${{ github.event_name == 'push' && 'full' || inputs.subset }} bash scripts/ci.sh 2>&1 | tee ci.log
       - name: Commit captures
         if: always()
         run: bash scripts/commit.sh

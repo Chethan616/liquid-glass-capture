@@ -12,3 +12,7 @@ A small SwiftUI app that GitHub Actions runs in the iOS Simulator to screenshot 
   Every PNG has a JSON beside it with each glass frame in points and the screen scale.
 
 Only Apple's public SwiftUI APIs are used (`glassEffect`, `GlassEffectContainer`, `.buttonStyle(.glass)`, `.glassProminent`).
+
+Run the workflow by hand (Actions → capture → Run workflow) with `subset` = `full` (all stills and videos, ~75 min),
+`lum` (uniform grey/colour backgrounds), `extra` (size series) or `pos` (position-code background for refraction).
+Results are merged into `captures/`.

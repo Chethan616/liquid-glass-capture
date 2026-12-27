@@ -4,7 +4,7 @@
 set -u
 git config user.name chethan616
 git config user.email Chethan616@users.noreply.github.com
-if [ -f out/DONE ] && [ -z "${1:-}" ]; then rm -rf captures; fi
+# out/ is always merged over captures/ so earlier subsets (lum, extra, pos) are kept
 # out/ is merged over captures/; earlier captures stay unless a full run replaces them
 mkdir -p captures/logs
 [ -d out ] && cp -R out/. captures/
