@@ -1,0 +1,148 @@
+{
+  "background" : "white",
+  "backgroundDefinition" : "rgb(255,255,255) everywhere",
+  "colorScheme" : "dark",
+  "deviceModel" : "iPhone18,1",
+  "deviceName" : "GlassCap",
+  "frames" : [
+    {
+      "centerX" : 201,
+      "centerY" : 540,
+      "height" : 28,
+      "name" : "capsule260x28",
+      "shape" : "capsule",
+      "width" : 260,
+      "x" : 71,
+      "y" : 526
+    },
+    {
+      "centerX" : 201,
+      "centerY" : 595,
+      "height" : 36,
+      "name" : "capsule260x36",
+      "shape" : "capsule",
+      "width" : 260,
+      "x" : 71,
+      "y" : 577
+    },
+    {
+      "centerX" : 201,
+      "centerY" : 655,
+      "height" : 46,
+      "name" : "capsule260x46",
+      "shape" : "capsule",
+      "width" : 260,
+      "x" : 71,
+      "y" : 632
+    },
+    {
+      "centerX" : 201,
+      "centerY" : 725,
+      "height" : 56,
+      "name" : "capsule260x56",
+      "shape" : "capsule",
+      "width" : 260,
+      "x" : 71,
+      "y" : 697
+    },
+    {
+      "centerX" : 201,
+      "centerY" : 810,
+      "height" : 72,
+      "name" : "capsule260x72",
+      "shape" : "capsule",
+      "width" : 260,
+      "x" : 71,
+      "y" : 774
+    },
+    {
+      "centerX" : 275,
+      "centerY" : 230,
+      "diameter" : 120,
+      "height" : 120,
+      "name" : "circle120",
+      "shape" : "circle",
+      "width" : 120,
+      "x" : 215,
+      "y" : 170
+    },
+    {
+      "centerX" : 201,
+      "centerY" : 400,
+      "diameter" : 160,
+      "height" : 160,
+      "name" : "circle160",
+      "shape" : "circle",
+      "width" : 160,
+      "x" : 121,
+      "y" : 320
+    },
+    {
+      "centerX" : 45,
+      "centerY" : 100,
+      "diameter" : 24,
+      "height" : 24,
+      "name" : "circle24",
+      "shape" : "circle",
+      "width" : 24,
+      "x" : 33,
+      "y" : 88
+    },
+    {
+      "centerX" : 105,
+      "centerY" : 100,
+      "diameter" : 32,
+      "height" : 32,
+      "name" : "circle32",
+      "shape" : "circle",
+      "width" : 32,
+      "x" : 89,
+      "y" : 84
+    },
+    {
+      "centerX" : 175,
+      "centerY" : 100,
+      "diameter" : 44,
+      "height" : 44,
+      "name" : "circle44",
+      "shape" : "circle",
+      "width" : 44,
+      "x" : 153,
+      "y" : 78
+    },
+    {
+      "centerX" : 265,
+      "centerY" : 100,
+      "diameter" : 64,
+      "height" : 64,
+      "name" : "circle64",
+      "shape" : "circle",
+      "width" : 64,
+      "x" : 233,
+      "y" : 68
+    },
+    {
+      "centerX" : 100,
+      "centerY" : 230,
+      "diameter" : 88,
+      "height" : 88,
+      "name" : "circle88",
+      "shape" : "circle",
+      "width" : 88,
+      "x" : 56,
+      "y" : 186
+    }
+  ],
+  "increaseContrast" : false,
+  "kind" : "sizes",
+  "reduceMotion" : false,
+  "reduceTransparency" : false,
+  "scene" : "sizes:white:regular",
+  "screenHeight" : 874,
+  "screenScale" : 3,
+  "screenWidth" : 402,
+  "systemVersion" : "26.5",
+  "units" : "points; origin top-left of screen; multiply by screenScale for pixels",
+  "variant" : "regular",
+  "variantAPI" : "Glass.regular"
+}

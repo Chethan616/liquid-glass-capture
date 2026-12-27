@@ -1,0 +1,54 @@
+{
+  "background" : "g128",
+  "backgroundDefinition" : "uniform grey rgb(128,128,128)",
+  "colorScheme" : "light",
+  "deviceModel" : "iPhone18,1",
+  "deviceName" : "GlassCap",
+  "frames" : [
+    {
+      "centerX" : 201,
+      "centerY" : 545,
+      "diameter" : 240,
+      "height" : 240,
+      "name" : "circle240",
+      "shape" : "circle",
+      "width" : 240,
+      "x" : 81,
+      "y" : 425
+    },
+    {
+      "centerX" : 201,
+      "centerY" : 230,
+      "cornerRadius" : 44,
+      "height" : 300,
+      "name" : "panel360x300r44",
+      "shape" : "RoundedRectangle(cornerRadius: 44, style: .continuous)",
+      "width" : 360,
+      "x" : 21,
+      "y" : 80
+    },
+    {
+      "centerX" : 201,
+      "centerY" : 760,
+      "cornerRadius" : 16,
+      "height" : 80,
+      "name" : "rect200x80r16",
+      "shape" : "RoundedRectangle(cornerRadius: 16, style: .continuous)",
+      "width" : 200,
+      "x" : 101,
+      "y" : 720
+    }
+  ],
+  "increaseContrast" : false,
+  "kind" : "panel",
+  "reduceMotion" : false,
+  "reduceTransparency" : false,
+  "scene" : "panel:g128:clear",
+  "screenHeight" : 874,
+  "screenScale" : 3,
+  "screenWidth" : 402,
+  "systemVersion" : "26.5",
+  "units" : "points; origin top-left of screen; multiply by screenScale for pixels",
+  "variant" : "clear",
+  "variantAPI" : "Glass.clear"
+}
