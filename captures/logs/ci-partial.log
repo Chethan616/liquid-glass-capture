@@ -42,9 +42,9 @@ visionOS 26.5 (26.5 - 23O470) - com.apple.CoreSimulator.SimRuntime.xrOS-26-5
 ⚙️  Generating project...
 ⚙️  Writing project...
 Created project at /Users/runner/work/liquid-glass-capture/liquid-glass-capture/GlassCapture.xcodeproj
-[21:48:39] runtime: com.apple.CoreSimulator.SimRuntime.iOS-26-5
-[21:48:40] device: iPhone 17 Pro 486401F2-BD2A-4604-A788-B94460BDD297
-[21:51:05] building
+[22:00:10] runtime: com.apple.CoreSimulator.SimRuntime.iOS-26-5
+[22:00:10] device: iPhone 17 Pro 1057049D-6DD2-4092-A95A-C1B2C96F2F63
+[22:03:20] building
 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/App/GlassCaptureApp.swift:174:24: warning: 'main' was deprecated in iOS 26.0: Use a UIScreen instance found through context instead (i.e, view.window.windowScene.screen), or for properties like UIScreen.scale with trait equivalents, use a traitCollection found through context.
 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/App/GlassCaptureApp.swift:175:24: warning: 'main' was deprecated in iOS 26.0: Use a UIScreen instance found through context instead (i.e, view.window.windowScene.screen), or for properties like UIScreen.scale with trait equivalents, use a traitCollection found through context.
 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/App/GlassCaptureApp.swift:176:19: warning: 'main' was deprecated in iOS 26.0: Use a UIScreen instance found through context instead (i.e, view.window.windowScene.screen), or for properties like UIScreen.scale with trait equivalents, use a traitCollection found through context.
@@ -54,9 +54,9 @@ Created project at /Users/runner/work/liquid-glass-capture/liquid-glass-capture/
 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/App/GlassCaptureApp.swift:83:31: warning: 'main' was deprecated in iOS 26.0: Use a UIScreen instance found through context instead (i.e, view.window.windowScene.screen), or for properties like UIScreen.scale with trait equivalents, use a traitCollection found through context.
 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/App/GlassCaptureApp.swift:167:32: warning: 'main' was deprecated in iOS 26.0: Use a UIScreen instance found through context instead (i.e, view.window.windowScene.screen), or for properties like UIScreen.scale with trait equivalents, use a traitCollection found through context.
 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/App/GlassCaptureApp.swift:167:68: warning: 'main' was deprecated in iOS 26.0: Use a UIScreen instance found through context instead (i.e, view.window.windowScene.screen), or for properties like UIScreen.scale with trait equivalents, use a traitCollection found through context.
-/Users/runner/work/liquid-glass-capture/liquid-glass-capture/App/Backgrounds.swift:112:31: warning: 'main' was deprecated in iOS 26.0: Use a UIScreen instance found through context instead (i.e, view.window.windowScene.screen), or for properties like UIScreen.scale with trait equivalents, use a traitCollection found through context.
+/Users/runner/work/liquid-glass-capture/liquid-glass-capture/App/Backgrounds.swift:119:31: warning: 'main' was deprecated in iOS 26.0: Use a UIScreen instance found through context instead (i.e, view.window.windowScene.screen), or for properties like UIScreen.scale with trait equivalents, use a traitCollection found through context.
 ** TEST BUILD SUCCEEDED **
-[21:53:16] data container: /Users/runner/Library/Developer/CoreSimulator/Devices/486401F2-BD2A-4604-A788-B94460BDD297/data/Containers/Data/Application/9468A893-07B5-4FD3-B40D-B0137D32D42A
-[21:53:24] luminance stills light
-[21:56:16] luminance stills dark
-[21:58:28] pushing partial results: extra
+[22:06:12] data container: /Users/runner/Library/Developer/CoreSimulator/Devices/1057049D-6DD2-4092-A95A-C1B2C96F2F63/data/Containers/Data/Application/57AAF5F4-2286-4F36-B306-1419096F1EE4
+[22:06:31] luminance stills light
+[22:08:25] luminance stills dark
+[22:09:47] pushing partial results: pos

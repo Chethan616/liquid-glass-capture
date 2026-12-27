@@ -1,0 +1,22 @@
+{
+  "background" : "posenc",
+  "backgroundDefinition" : "position code: r = round(255*tri(x\/(96*s))), g = round(255*tri(y\/(96*s))), b = round(255*x\/(w-1)); tri(t) = 1 - |2*(t - floor(t)) - 1|",
+  "colorScheme" : "dark",
+  "deviceModel" : "iPhone18,1",
+  "deviceName" : "GlassCap",
+  "frames" : [
+
+  ],
+  "increaseContrast" : false,
+  "kind" : "plain",
+  "reduceMotion" : false,
+  "reduceTransparency" : false,
+  "scene" : "plain:posenc",
+  "screenHeight" : 874,
+  "screenScale" : 3,
+  "screenWidth" : 402,
+  "systemVersion" : "26.5",
+  "units" : "points; origin top-left of screen; multiply by screenScale for pixels",
+  "variant" : "regular",
+  "variantAPI" : "Glass.regular"
+}
