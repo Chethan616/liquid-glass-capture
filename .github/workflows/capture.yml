@@ -27,7 +27,7 @@ jobs:
       - name: Capture
         run: |
           set -o pipefail
-          SUBSET=${{ github.event_name == 'push' && 'extra' || inputs.subset }} bash scripts/ci.sh 2>&1 | tee ci.log
+          SUBSET=${{ github.event_name == 'push' && 'pos' || inputs.subset }} bash scripts/ci.sh 2>&1 | tee ci.log
       - name: Commit captures
         if: always()
         run: bash scripts/commit.sh

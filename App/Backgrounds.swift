@@ -29,6 +29,7 @@ enum Backgrounds {
         "split": "black when x < w/2 else white (w = width in pixels)",
         "colorbars": "8 vertical bars, bar = floor(x*8/w): white, yellow, cyan, green, magenta, red, blue, black (all 0/255)",
         "gradient": "r = round(255*x/(w-1)), g = round(255*y/(h-1)), b = 255 - r",
+        "posenc": "position code: r = round(255*tri(x/(96*s))), g = round(255*tri(y/(96*s))), b = round(255*x/(w-1)); tri(t) = 1 - |2*(t - floor(t)) - 1|",
     ]
 
     static func definition(_ name: String) -> String {
@@ -61,6 +62,12 @@ enum Backgrounds {
                 (255, 0, 255), (255, 0, 0), (0, 0, 255), (0, 0, 0),
             ]
             return bars[min(7, x * 8 / w)]
+        case "posenc":
+            func tri(_ t: Double) -> Double { 1 - abs(2 * (t - t.rounded(.down)) - 1) }
+            let r = UInt8((255 * tri(Double(x) / Double(96 * s))).rounded())
+            let g = UInt8((255 * tri(Double(y) / Double(96 * s))).rounded())
+            let b = UInt8((255.0 * Double(x) / Double(max(1, w - 1))).rounded())
+            return (r, g, b)
         case "gradient":
             let r = UInt8((255.0 * Double(x) / Double(max(1, w - 1))).rounded())
             let g = UInt8((255.0 * Double(y) / Double(max(1, h - 1))).rounded())
