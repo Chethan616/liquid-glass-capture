@@ -1,0 +1,44 @@
+name: GlassCapture
+options:
+  bundleIdPrefix: io.github.chethan616
+  deploymentTarget:
+    iOS: "26.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    CODE_SIGN_STYLE: Manual
+    CODE_SIGN_IDENTITY: "-"
+    DEVELOPMENT_TEAM: ""
+    TARGETED_DEVICE_FAMILY: "1"
+    GENERATE_INFOPLIST_FILE: YES
+targets:
+  GlassCapture:
+    type: application
+    platform: iOS
+    sources: [App]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.chethan616.GlassCapture
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_UIStatusBarHidden: NO
+        INFOPLIST_KEY_CFBundleDisplayName: GlassCapture
+        SWIFT_OPTIMIZATION_LEVEL: "-O"
+  GlassCaptureUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UITests]
+    dependencies:
+      - target: GlassCapture
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.chethan616.GlassCaptureUITests
+        TEST_TARGET_NAME: GlassCapture
+schemes:
+  GlassCapture:
+    build:
+      targets:
+        GlassCapture: all
+        GlassCaptureUITests: [test]
+    test:
+      targets: [GlassCaptureUITests]
