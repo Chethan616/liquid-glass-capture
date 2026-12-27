@@ -73,6 +73,16 @@ stills() { # dir [subset]
   local BGS="white black grey checker stripes hstripes split colorbars gradient"
   # warm-up launch so the first real shot is not the launch screen
   shot $dir warmup plain:white; rm -f $dir/warmup.*
+  if [ "$subset" = extra ]; then
+    for bg in split checker g128 white black; do
+      for v in regular clear; do
+        shot $dir sizes-$bg-$v sizes:$bg:$v
+        shot $dir panel-$bg-$v panel:$bg:$v
+      done
+    done
+    shot $dir shapes-stripes-interactive shapes:stripes:interactive
+    return
+  fi
   if [ "$subset" = lum ]; then
     for g in g0 g16 g32 g48 g64 g96 g128 g160 g192 g224 g255; do
       for v in regular clear; do shot $dir shapes-$g-$v shapes:$g:$v; done
@@ -176,10 +186,10 @@ for MODE in light dark; do
   log "luminance stills $MODE"
   xcrun simctl ui "$UDID" appearance $MODE
   sleep 2
-  stills $OUT/lum/$MODE lum
+  if [ "${SUBSET:-full}" = extra ]; then stills $OUT/extra/$MODE extra; else stills $OUT/lum/$MODE lum; fi
 done
-push_partial lum
-if [ "${LUM_ONLY:-0}" = 1 ]; then echo "lum only" > $OUT/LUM_DONE; exit 0; fi
+push_partial ${SUBSET:-lum}
+if [ "${SUBSET:-full}" != full ]; then echo "subset ${SUBSET}" > $OUT/SUBSET_DONE; exit 0; fi
 
 for MODE in light dark; do
   log "stills $MODE"

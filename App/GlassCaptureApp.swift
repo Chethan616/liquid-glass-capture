@@ -146,6 +146,7 @@ struct RootView: View {
         case "controls": Canvas0(bg: spec.bg) { ControlsScene() }
         case "press": Canvas0(bg: spec.bg) { PressScene() }
         case "merge": Canvas0(bg: spec.bg) { MergeScene() }
+        case "panel": Canvas0(bg: spec.bg) { PanelScene(glass: GlassVariant.make(spec.variant)) }
         case "toolbar": ToolbarScene(bg: spec.bg)
         case "tabbar": TabBarScene(bg: spec.bg)
         default: Canvas0(bg: spec.bg) { Text("unknown scene \(spec.raw)") }
@@ -258,6 +259,29 @@ struct SizesScene: View {
             .glassEffect(glass, in: .capsule)
             .recordFrame("capsule260x\(Int(h))", ["shape": "capsule", "height": h])
             .position(x: cx, y: y)
+    }
+}
+
+// MARK: - Panels (large shapes, all centred on x = screen centre)
+
+struct PanelScene: View {
+    let glass: Glass
+    var body: some View {
+        ZStack(alignment: .topLeading) {
+            Color.clear.frame(width: 360, height: 300)
+                .glassEffect(glass, in: RoundedRectangle(cornerRadius: 44, style: .continuous))
+                .recordFrame("panel360x300r44", ["shape": "RoundedRectangle(cornerRadius: 44, style: .continuous)", "cornerRadius": 44])
+                .position(x: cx, y: 230)
+            Color.clear.frame(width: 240, height: 240)
+                .glassEffect(glass, in: .circle)
+                .recordFrame("circle240", ["shape": "circle", "diameter": 240])
+                .position(x: cx, y: 545)
+            Color.clear.frame(width: 200, height: 80)
+                .glassEffect(glass, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+                .recordFrame("rect200x80r16", ["shape": "RoundedRectangle(cornerRadius: 16, style: .continuous)", "cornerRadius": 16])
+                .position(x: cx, y: 760)
+        }
+        .frame(width: screenW, height: screenH, alignment: .topLeading)
     }
 }
 
