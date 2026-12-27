@@ -1,0 +1,123 @@
+{
+  "background" : "colorbars",
+  "backgroundDefinition" : "8 vertical bars, bar = floor(x*8\/w): white, yellow, cyan, green, magenta, red, blue, black (all 0\/255)",
+  "colorScheme" : "light",
+  "deviceModel" : "iPhone18,1",
+  "deviceName" : "GlassCap",
+  "frames" : [
+    {
+      "centerX" : 201,
+      "centerY" : 375,
+      "height" : 46,
+      "name" : "capsule220x46",
+      "shape" : "capsule",
+      "width" : 220,
+      "x" : 91,
+      "y" : 352
+    },
+    {
+      "centerX" : 201,
+      "centerY" : 170,
+      "diameter" : 120,
+      "height" : 120,
+      "name" : "circle120",
+      "shape" : "circle",
+      "width" : 120,
+      "x" : 141,
+      "y" : 110
+    },
+    {
+      "centerX" : 201,
+      "centerY" : 290,
+      "diameter" : 44,
+      "height" : 44,
+      "name" : "circle44",
+      "shape" : "circle",
+      "width" : 44,
+      "x" : 179,
+      "y" : 268
+    },
+    {
+      "centerX" : 201,
+      "centerY" : 650,
+      "height" : 44,
+      "name" : "groupCapsuleIcons",
+      "note" : "HStack of 3 SF Symbols 19pt medium, 44x44 cells, 4pt horizontal padding",
+      "shape" : "capsule",
+      "width" : 140,
+      "x" : 131,
+      "y" : 628
+    },
+    {
+      "centerX" : 245,
+      "centerY" : 650,
+      "height" : 44,
+      "name" : "groupIcon-ellipsis",
+      "pointSize" : 19,
+      "shape" : "icon",
+      "symbol" : "ellipsis",
+      "width" : 44,
+      "x" : 223,
+      "y" : 628
+    },
+    {
+      "centerX" : 201,
+      "centerY" : 650,
+      "height" : 44,
+      "name" : "groupIcon-heart",
+      "pointSize" : 19,
+      "shape" : "icon",
+      "symbol" : "heart",
+      "width" : 44,
+      "x" : 179,
+      "y" : 628
+    },
+    {
+      "centerX" : 157,
+      "centerY" : 650,
+      "height" : 44,
+      "name" : "groupIcon-square.and.arrow.up",
+      "pointSize" : 19,
+      "shape" : "icon",
+      "symbol" : "square.and.arrow.up",
+      "width" : 44,
+      "x" : 135,
+      "y" : 628
+    },
+    {
+      "centerX" : 201,
+      "centerY" : 745,
+      "font" : "body",
+      "height" : 46,
+      "name" : "labelCapsule160x46",
+      "shape" : "capsule",
+      "text" : "Glass label",
+      "width" : 160,
+      "x" : 121,
+      "y" : 722
+    },
+    {
+      "centerX" : 201,
+      "centerY" : 505,
+      "cornerRadius" : 32,
+      "height" : 150,
+      "name" : "roundedRect300x150r32",
+      "shape" : "RoundedRectangle(cornerRadius: 32, style: .continuous)",
+      "width" : 300,
+      "x" : 51,
+      "y" : 430
+    }
+  ],
+  "increaseContrast" : false,
+  "kind" : "shapes",
+  "reduceMotion" : false,
+  "reduceTransparency" : false,
+  "scene" : "shapes:colorbars:regular",
+  "screenHeight" : 874,
+  "screenScale" : 3,
+  "screenWidth" : 402,
+  "systemVersion" : "26.5",
+  "units" : "points; origin top-left of screen; multiply by screenScale for pixels",
+  "variant" : "regular",
+  "variantAPI" : "Glass.regular"
+}

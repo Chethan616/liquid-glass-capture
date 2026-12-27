@@ -1,0 +1,20 @@
+RECORD_START_APPROX 1798405287.301
+RECORD_STOP_APPROX 1798405344.267
+MARK 1798405301.123 launched press:gradient
+MARK 1798405303.198 hold-begin pressCircle
+MARK 1798405305.055 hold-end pressCircle
+MARK 1798405307.069 tap pressCircle
+MARK 1798405309.446 hold-begin pressCapsule
+MARK 1798405311.957 hold-end pressCapsule
+MARK 1798405313.968 tap pressCapsule
+MARK 1798405317.043 hold-begin pressClearCircle
+MARK 1798405318.902 hold-end pressClearCircle
+MARK 1798405320.916 tap pressClearCircle
+MARK 1798405323.286 hold-begin pressButton
+MARK 1798405325.806 hold-end pressButton
+MARK 1798405327.815 tap pressButton
+MARK 1798405330.914 hold-begin pressProminent
+MARK 1798405333.422 hold-end pressProminent
+MARK 1798405335.431 tap pressProminent
+MARK 1798405338.516 drag-begin pressCircle
+MARK 1798405341.018 drag-end pressCircle

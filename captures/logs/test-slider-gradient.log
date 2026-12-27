@@ -1,0 +1,81 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project GlassCapture.xcodeproj -scheme GlassCapture -destination id=F0ADDB74-7F64-44BE-BC37-854D48E953B9 -derivedDataPath build "-only-testing:GlassCaptureUITests/CaptureUITests/testSlider"
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:F0ADDB74-7F64-44BE-BC37-854D48E953B9, OS:26.5, name:GlassCap }
+{ platform:iOS Simulator, arch:x86_64, id:F0ADDB74-7F64-44BE-BC37-854D48E953B9, OS:26.5, name:GlassCap }
+2026-12-27 21:03:13.848703+0000 GlassCaptureUITests-Runner[88477:229069] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-27 21:03:14.876.
+Test Suite 'GlassCaptureUITests.xctest' started at 2026-12-27 21:03:14.876.
+Test Suite 'CaptureUITests' started at 2026-12-27 21:03:14.877.
+Test Case '-[GlassCaptureUITests.CaptureUITests testSlider]' started.
+    t =     0.00s Start Test at 2026-12-27 21:03:14.878
+    t =     0.03s Set Up
+    t =     0.04s Open io.github.chethan616.GlassCapture
+    t =     0.04s     Launch io.github.chethan616.GlassCapture
+2026-12-27 21:03:15.204 xcodebuild[88464:228834] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-27 21:03:15.204 xcodebuild[88464:228834] [MT] IDELaunchParametersSnapshot: no debugger version
+objc[88477]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x1060a8310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x106150398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =     3.06s         Setting up automation session
+    t =     4.55s         Wait for io.github.chethan616.GlassCapture to idle
+MARK 1798405401.323 launched controls:gradient
+    t =     8.47s Waiting 5.0s for Slider (First Match) to exist
+    t =     9.51s     Checking `Expect predicate `existsNoRetry == 1` for object Slider (First Match)`
+    t =     9.51s         Checking existence of `Slider (First Match)`
+    t =     9.56s Find the Slider (First Match)
+MARK 1798405404.485 slider-hold
+    t =     9.61s Press Target Application 'io.github.chethan616.GlassCapture'[0.00, 0.00] -> (137.0, 385.5) for 1.5 seconds
+    t =     9.61s     Wait for io.github.chethan616.GlassCapture to idle
+    t =     9.62s     Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =     9.65s     Check for interrupting elements affecting "GlassCapture" Application
+    t =     9.68s     Synthesize event
+    t =     9.68s         Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =     9.70s         Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =     9.72s         Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =    11.46s     Wait for io.github.chethan616.GlassCapture to idle
+MARK 1798405407.339 slider-hold-end
+MARK 1798405409.349 slider-drag right
+    t =    14.47s Press Target Application 'io.github.chethan616.GlassCapture'[0.00, 0.00] -> (137.0, 385.5) for 0.4 seconds, then drag to Target Application 'io.github.chethan616.GlassCapture'[0.00, 0.00] -> (341.0, 385.5) with velocity of 150.00 pixels per second, and then hold for 1.0 seconds 
+    t =    14.47s     Wait for io.github.chethan616.GlassCapture to idle
+    t =    14.48s     Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =    14.50s     Check for interrupting elements affecting "GlassCapture" Application
+    t =    14.52s     Synthesize event
+    t =    14.52s         Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =    14.53s         Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =    14.55s         Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =    14.57s         Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =    14.59s         Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =    17.63s     Wait for io.github.chethan616.GlassCapture to idle
+MARK 1798405413.510 slider-drag-end
+MARK 1798405415.510 slider-drag left fast
+    t =    20.63s Press Target Application 'io.github.chethan616.GlassCapture'[0.00, 0.00] -> (341.0, 385.5) for 0.2 seconds, then drag to Target Application 'io.github.chethan616.GlassCapture'[0.00, 0.00] -> (61.0, 385.5) with velocity of 600.00 pixels per second, and then hold for 0.5 seconds 
+    t =    20.63s     Wait for io.github.chethan616.GlassCapture to idle
+    t =    20.64s     Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =    20.66s     Check for interrupting elements affecting "GlassCapture" Application
+    t =    20.68s     Synthesize event
+    t =    20.69s         Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =    20.70s         Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =    20.74s         Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =    20.75s         Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =    20.77s         Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =    22.22s     Wait for io.github.chethan616.GlassCapture to idle
+MARK 1798405417.148 slider-drag-end
+    t =    24.28s Tear Down
+Test Case '-[GlassCaptureUITests.CaptureUITests testSlider]' passed (24.546 seconds).
+Test Suite 'CaptureUITests' passed at 2026-12-27 21:03:39.425.
+	 Executed 1 test, with 0 failures (0 unexpected) in 24.546 (24.548) seconds
+Test Suite 'GlassCaptureUITests.xctest' passed at 2026-12-27 21:03:39.426.
+	 Executed 1 test, with 0 failures (0 unexpected) in 24.546 (24.549) seconds
+Test Suite 'Selected tests' passed at 2026-12-27 21:03:39.426.
+	 Executed 1 test, with 0 failures (0 unexpected) in 24.546 (24.550) seconds
+2026-12-27 21:03:39.940 xcodebuild[88464:228834] [MT] IDETestOperationsObserverDebug: 29.455 elapsed -- Testing started completed.
+2026-12-27 21:03:39.940 xcodebuild[88464:228834] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-27 21:03:39.940 xcodebuild[88464:228834] [MT] IDETestOperationsObserverDebug: 29.455 sec, +29.455 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Logs/Test/Test-GlassCapture-2026.12.27_21-03-09-+0000.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

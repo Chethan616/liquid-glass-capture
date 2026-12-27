@@ -1,0 +1,22 @@
+{
+  "background" : "colorbars",
+  "backgroundDefinition" : "8 vertical bars, bar = floor(x*8\/w): white, yellow, cyan, green, magenta, red, blue, black (all 0\/255)",
+  "colorScheme" : "light",
+  "deviceModel" : "iPhone18,1",
+  "deviceName" : "GlassCap",
+  "frames" : [
+
+  ],
+  "increaseContrast" : false,
+  "kind" : "tabbar",
+  "reduceMotion" : false,
+  "reduceTransparency" : false,
+  "scene" : "tabbar:colorbars",
+  "screenHeight" : 874,
+  "screenScale" : 3,
+  "screenWidth" : 402,
+  "systemVersion" : "26.5",
+  "units" : "points; origin top-left of screen; multiply by screenScale for pixels",
+  "variant" : "regular",
+  "variantAPI" : "Glass.regular"
+}

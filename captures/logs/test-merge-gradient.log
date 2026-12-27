@@ -1,0 +1,42 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project GlassCapture.xcodeproj -scheme GlassCapture -destination id=F0ADDB74-7F64-44BE-BC37-854D48E953B9 -derivedDataPath build "-only-testing:GlassCaptureUITests/CaptureUITests/testMerge"
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:F0ADDB74-7F64-44BE-BC37-854D48E953B9, OS:26.5, name:GlassCap }
+{ platform:iOS Simulator, arch:x86_64, id:F0ADDB74-7F64-44BE-BC37-854D48E953B9, OS:26.5, name:GlassCap }
+2026-12-27 21:06:29.224498+0000 GlassCaptureUITests-Runner[99662:258138] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-27 21:06:30.405.
+Test Suite 'GlassCaptureUITests.xctest' started at 2026-12-27 21:06:30.406.
+Test Suite 'CaptureUITests' started at 2026-12-27 21:06:30.406.
+Test Case '-[GlassCaptureUITests.CaptureUITests testMerge]' started.
+    t =     0.00s Start Test at 2026-12-27 21:06:30.407
+    t =     0.03s Set Up
+    t =     0.03s Open io.github.chethan616.GlassCapture
+    t =     0.03s     Launch io.github.chethan616.GlassCapture
+2026-12-27 21:06:31.267 xcodebuild[99649:257872] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-27 21:06:31.267 xcodebuild[99649:257872] [MT] IDELaunchParametersSnapshot: no debugger version
+objc[99662]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x10738c310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x106718398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =     2.73s         Setting up automation session
+    t =     4.30s         Wait for io.github.chethan616.GlassCapture to idle
+MARK 1798405596.365 launched merge:gradient
+MARK 1798405598.378 merge-start (app animates every 2s)
+MARK 1798405615.383 merge-end
+    t =    24.98s Tear Down
+Test Case '-[GlassCaptureUITests.CaptureUITests testMerge]' passed (25.245 seconds).
+Test Suite 'CaptureUITests' passed at 2026-12-27 21:06:55.652.
+	 Executed 1 test, with 0 failures (0 unexpected) in 25.245 (25.246) seconds
+Test Suite 'GlassCaptureUITests.xctest' passed at 2026-12-27 21:06:55.653.
+	 Executed 1 test, with 0 failures (0 unexpected) in 25.245 (25.247) seconds
+Test Suite 'Selected tests' passed at 2026-12-27 21:06:55.653.
+	 Executed 1 test, with 0 failures (0 unexpected) in 25.245 (25.248) seconds
+2026-12-27 21:06:56.270 xcodebuild[99649:257872] [MT] IDETestOperationsObserverDebug: 30.736 elapsed -- Testing started completed.
+2026-12-27 21:06:56.270 xcodebuild[99649:257872] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-27 21:06:56.270 xcodebuild[99649:257872] [MT] IDETestOperationsObserverDebug: 30.736 sec, +30.736 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Logs/Test/Test-GlassCapture-2026.12.27_21-06-23-+0000.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

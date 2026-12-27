@@ -1,0 +1,92 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project GlassCapture.xcodeproj -scheme GlassCapture -destination id=F0ADDB74-7F64-44BE-BC37-854D48E953B9 -derivedDataPath build "-only-testing:GlassCaptureUITests/CaptureUITests/testSegment"
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:F0ADDB74-7F64-44BE-BC37-854D48E953B9, OS:26.5, name:GlassCap }
+{ platform:iOS Simulator, arch:x86_64, id:F0ADDB74-7F64-44BE-BC37-854D48E953B9, OS:26.5, name:GlassCap }
+2026-12-27 21:02:32.717421+0000 GlassCaptureUITests-Runner[86669:224413] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-27 21:02:34.135.
+Test Suite 'GlassCaptureUITests.xctest' started at 2026-12-27 21:02:34.136.
+Test Suite 'CaptureUITests' started at 2026-12-27 21:02:34.137.
+Test Case '-[GlassCaptureUITests.CaptureUITests testSegment]' started.
+    t =     0.00s Start Test at 2026-12-27 21:02:34.141
+    t =     0.04s Set Up
+    t =     0.05s Open io.github.chethan616.GlassCapture
+    t =     0.05s     Launch io.github.chethan616.GlassCapture
+2026-12-27 21:02:34.398 xcodebuild[86164:223211] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-27 21:02:34.398 xcodebuild[86164:223211] [MT] IDELaunchParametersSnapshot: no debugger version
+objc[86669]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x1066bc310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x10661c398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =     2.54s         Setting up automation session
+    t =     4.04s         Wait for io.github.chethan616.GlassCapture to idle
+MARK 1798405360.322 launched controls:gradient
+    t =     8.20s Checking existence of `"segments" SegmentedControl`
+    t =     8.32s Waiting 5.0s for "segments" SegmentedControl to exist
+    t =     9.34s     Checking `Expect predicate `existsNoRetry == 1` for object "segments" SegmentedControl`
+    t =     9.34s         Checking existence of `"segments" SegmentedControl`
+    t =     9.36s Find the "segments" SegmentedControl
+MARK 1798405363.525 seg-tap Two
+    t =     9.39s Tap Target Application 'io.github.chethan616.GlassCapture'[0.00, 0.00] -> (201.0, 332.5)
+    t =     9.39s     Wait for io.github.chethan616.GlassCapture to idle
+    t =     9.40s     Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =     9.43s     Check for interrupting elements affecting "GlassCapture" Application
+    t =     9.45s     Synthesize event
+    t =     9.45s         Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =     9.46s         Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =     9.48s         Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =     9.78s     Wait for io.github.chethan616.GlassCapture to idle
+MARK 1798405367.166 seg-drag One->Three
+    t =    13.03s Press Target Application 'io.github.chethan616.GlassCapture'[0.00, 0.00] -> (201.0, 332.5) for 0.3 seconds, then drag to Target Application 'io.github.chethan616.GlassCapture'[0.00, 0.00] -> (307.7, 332.5) with velocity of 200.00 pixels per second, and then hold for 0.6 seconds 
+    t =    13.03s     Wait for io.github.chethan616.GlassCapture to idle
+    t =    13.03s     Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =    13.06s     Check for interrupting elements affecting "GlassCapture" Application
+    t =    13.08s     Synthesize event
+    t =    13.08s         Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =    13.10s         Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =    13.12s         Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =    13.13s         Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =    13.16s         Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =    14.90s     Wait for io.github.chethan616.GlassCapture to idle
+MARK 1798405369.625 seg-drag-end
+MARK 1798405371.634 seg-drag Three->One slow
+    t =    17.50s Press Target Application 'io.github.chethan616.GlassCapture'[0.00, 0.00] -> (307.7, 332.5) for 0.3 seconds, then drag to Target Application 'io.github.chethan616.GlassCapture'[0.00, 0.00] -> (94.3, 332.5) with velocity of 80.00 pixels per second, and then hold for 0.6 seconds 
+    t =    17.50s     Wait for io.github.chethan616.GlassCapture to idle
+    t =    17.50s     Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =    17.52s     Check for interrupting elements affecting "GlassCapture" Application
+    t =    17.55s     Synthesize event
+    t =    17.55s         Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =    17.57s         Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =    17.58s         Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =    17.60s         Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =    17.73s         Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =    21.56s     Wait for io.github.chethan616.GlassCapture to idle
+MARK 1798405376.302 seg-drag-end
+MARK 1798405378.307 seg-hold One
+    t =    24.17s Press Target Application 'io.github.chethan616.GlassCapture'[0.00, 0.00] -> (94.3, 332.5) for 1.5 seconds
+    t =    24.17s     Wait for io.github.chethan616.GlassCapture to idle
+    t =    24.17s     Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =    24.19s     Check for interrupting elements affecting "GlassCapture" Application
+    t =    24.21s     Synthesize event
+    t =    24.21s         Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =    24.22s         Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =    24.24s         Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =    26.00s     Wait for io.github.chethan616.GlassCapture to idle
+MARK 1798405380.742 seg-hold-end
+    t =    28.61s Tear Down
+Test Case '-[GlassCaptureUITests.CaptureUITests testSegment]' passed (28.881 seconds).
+Test Suite 'CaptureUITests' passed at 2026-12-27 21:03:03.022.
+	 Executed 1 test, with 0 failures (0 unexpected) in 28.881 (28.885) seconds
+Test Suite 'GlassCaptureUITests.xctest' passed at 2026-12-27 21:03:03.022.
+	 Executed 1 test, with 0 failures (0 unexpected) in 28.881 (28.886) seconds
+Test Suite 'Selected tests' passed at 2026-12-27 21:03:03.023.
+	 Executed 1 test, with 0 failures (0 unexpected) in 28.881 (28.888) seconds
+2026-12-27 21:03:03.784 xcodebuild[86164:223211] [MT] IDETestOperationsObserverDebug: 33.730 elapsed -- Testing started completed.
+2026-12-27 21:03:03.784 xcodebuild[86164:223211] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-27 21:03:03.785 xcodebuild[86164:223211] [MT] IDETestOperationsObserverDebug: 33.730 sec, +33.730 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Logs/Test/Test-GlassCapture-2026.12.27_21-02-28-+0000.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

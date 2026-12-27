@@ -1,0 +1,20 @@
+RECORD_START_APPROX 1798404795.750
+RECORD_STOP_APPROX 1798404871.551
+MARK 1798404826.937 launched press:checker
+MARK 1798404829.049 hold-begin pressCircle
+MARK 1798404831.120 hold-end pressCircle
+MARK 1798404833.127 tap pressCircle
+MARK 1798404835.487 hold-begin pressCapsule
+MARK 1798404837.992 hold-end pressCapsule
+MARK 1798404840.001 tap pressCapsule
+MARK 1798404843.231 hold-begin pressClearCircle
+MARK 1798404845.058 hold-end pressClearCircle
+MARK 1798404847.059 tap pressClearCircle
+MARK 1798404849.442 hold-begin pressButton
+MARK 1798404851.958 hold-end pressButton
+MARK 1798404853.968 tap pressButton
+MARK 1798404857.062 hold-begin pressProminent
+MARK 1798404859.572 hold-end pressProminent
+MARK 1798404861.579 tap pressProminent
+MARK 1798404864.663 drag-begin pressCircle
+MARK 1798404867.186 drag-end pressCircle

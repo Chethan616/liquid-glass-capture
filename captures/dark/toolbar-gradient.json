@@ -1,0 +1,22 @@
+{
+  "background" : "gradient",
+  "backgroundDefinition" : "r = round(255*x\/(w-1)), g = round(255*y\/(h-1)), b = 255 - r",
+  "colorScheme" : "dark",
+  "deviceModel" : "iPhone18,1",
+  "deviceName" : "GlassCap",
+  "frames" : [
+
+  ],
+  "increaseContrast" : false,
+  "kind" : "toolbar",
+  "reduceMotion" : false,
+  "reduceTransparency" : false,
+  "scene" : "toolbar:gradient",
+  "screenHeight" : 874,
+  "screenScale" : 3,
+  "screenWidth" : 402,
+  "systemVersion" : "26.5",
+  "units" : "points; origin top-left of screen; multiply by screenScale for pixels",
+  "variant" : "regular",
+  "variantAPI" : "Glass.regular"
+}

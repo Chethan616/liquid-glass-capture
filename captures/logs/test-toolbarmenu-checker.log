@@ -1,0 +1,61 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project GlassCapture.xcodeproj -scheme GlassCapture -destination id=F0ADDB74-7F64-44BE-BC37-854D48E953B9 -derivedDataPath build "-only-testing:GlassCaptureUITests/CaptureUITests/testToolbarMenu"
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:F0ADDB74-7F64-44BE-BC37-854D48E953B9, OS:26.5, name:GlassCap }
+{ platform:iOS Simulator, arch:x86_64, id:F0ADDB74-7F64-44BE-BC37-854D48E953B9, OS:26.5, name:GlassCap }
+2026-12-27 21:04:59.295052+0000 GlassCaptureUITests-Runner[94693:244616] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-27 21:05:00.661.
+Test Suite 'GlassCaptureUITests.xctest' started at 2026-12-27 21:05:00.661.
+Test Suite 'CaptureUITests' started at 2026-12-27 21:05:00.662.
+Test Case '-[GlassCaptureUITests.CaptureUITests testToolbarMenu]' started.
+    t =     0.00s Start Test at 2026-12-27 21:05:00.664
+    t =     0.04s Set Up
+    t =     0.05s Open io.github.chethan616.GlassCapture
+2026-12-27 21:05:00.845 xcodebuild[94677:244368] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-27 21:05:00.845 xcodebuild[94677:244368] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     0.05s     Launch io.github.chethan616.GlassCapture
+objc[94693]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x1063c0310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x103264398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =     2.56s         Setting up automation session
+    t =     4.08s         Wait for io.github.chethan616.GlassCapture to idle
+MARK 1798405507.260 launched toolbar:checker
+MARK 1798405509.262 toolbar-idle
+    t =     9.61s Checking existence of `"More" Button`
+MARK 1798405510.393 toolbar-menu-open
+    t =     9.74s Tap "More" Button
+    t =     9.74s     Wait for io.github.chethan616.GlassCapture to idle
+    t =     9.75s     Find the "More" Button
+    t =     9.82s     Check for interrupting elements affecting "More" Button
+    t =     9.88s     Synthesize event
+    t =    10.21s     Wait for io.github.chethan616.GlassCapture to idle
+MARK 1798405515.093 toolbar-menu-close
+    t =    14.43s Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =    14.49s Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =    14.53s Tap Target Application 'io.github.chethan616.GlassCapture'[0.00, 0.00] -> (201.0, 437.0)
+    t =    14.54s     Wait for io.github.chethan616.GlassCapture to idle
+    t =    14.54s     Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =    14.58s     Check for interrupting elements affecting "GlassCapture" Application
+    t =    14.63s     Synthesize event
+    t =    14.64s         Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =    14.68s         Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =    14.73s         Find the Target Application 'io.github.chethan616.GlassCapture'
+    t =    15.12s     Wait for io.github.chethan616.GlassCapture to idle
+    t =    19.15s Tear Down
+Test Case '-[GlassCaptureUITests.CaptureUITests testToolbarMenu]' passed (19.400 seconds).
+Test Suite 'CaptureUITests' passed at 2026-12-27 21:05:20.064.
+	 Executed 1 test, with 0 failures (0 unexpected) in 19.400 (19.402) seconds
+Test Suite 'GlassCaptureUITests.xctest' passed at 2026-12-27 21:05:20.066.
+	 Executed 1 test, with 0 failures (0 unexpected) in 19.400 (19.405) seconds
+Test Suite 'Selected tests' passed at 2026-12-27 21:05:20.067.
+	 Executed 1 test, with 0 failures (0 unexpected) in 19.400 (19.406) seconds
+2026-12-27 21:05:38.426 xcodebuild[94677:244368] [MT] IDETestOperationsObserverDebug: 42.060 elapsed -- Testing started completed.
+2026-12-27 21:05:38.426 xcodebuild[94677:244368] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-27 21:05:38.427 xcodebuild[94677:244368] [MT] IDETestOperationsObserverDebug: 42.060 sec, +42.060 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Logs/Test/Test-GlassCapture-2026.12.27_21-04-54-+0000.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

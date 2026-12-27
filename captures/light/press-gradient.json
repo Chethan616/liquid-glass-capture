@@ -1,0 +1,72 @@
+{
+  "background" : "gradient",
+  "backgroundDefinition" : "r = round(255*x\/(w-1)), g = round(255*y\/(h-1)), b = 255 - r",
+  "colorScheme" : "light",
+  "deviceModel" : "iPhone18,1",
+  "deviceName" : "GlassCap",
+  "frames" : [
+    {
+      "centerX" : 201,
+      "centerY" : 640,
+      "height" : 50.333333333333371,
+      "name" : "pressButtonGlass",
+      "width" : 136.33333333333329,
+      "x" : 132.83333333333334,
+      "y" : 614.83333333333337
+    },
+    {
+      "centerX" : 201,
+      "centerY" : 730,
+      "height" : 50.333333333333371,
+      "name" : "pressButtonProminent",
+      "width" : 118,
+      "x" : 142,
+      "y" : 704.83333333333337
+    },
+    {
+      "centerX" : 201,
+      "centerY" : 360,
+      "height" : 46,
+      "name" : "pressCapsule220x46",
+      "shape" : "capsule",
+      "variant" : "Glass.regular.interactive()",
+      "width" : 220,
+      "x" : 91,
+      "y" : 337
+    },
+    {
+      "centerX" : 201,
+      "centerY" : 200,
+      "height" : 120,
+      "name" : "pressCircle120",
+      "shape" : "circle",
+      "variant" : "Glass.regular.interactive()",
+      "width" : 120,
+      "x" : 141,
+      "y" : 140
+    },
+    {
+      "centerX" : 201,
+      "centerY" : 500,
+      "height" : 120,
+      "name" : "pressClearCircle120",
+      "shape" : "circle",
+      "variant" : "Glass.clear.interactive()",
+      "width" : 120,
+      "x" : 141,
+      "y" : 440
+    }
+  ],
+  "increaseContrast" : false,
+  "kind" : "press",
+  "reduceMotion" : false,
+  "reduceTransparency" : false,
+  "scene" : "press:gradient",
+  "screenHeight" : 874,
+  "screenScale" : 3,
+  "screenWidth" : 402,
+  "systemVersion" : "26.5",
+  "units" : "points; origin top-left of screen; multiply by screenScale for pixels",
+  "variant" : "regular",
+  "variantAPI" : "Glass.regular"
+}
