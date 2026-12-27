@@ -5,6 +5,7 @@ set -u
 git config user.name chethan616
 git config user.email Chethan616@users.noreply.github.com
 if [ -f out/DONE ] && [ -z "${1:-}" ]; then rm -rf captures; fi
+# out/ is merged over captures/; earlier captures stay unless a full run replaces them
 mkdir -p captures/logs
 [ -d out ] && cp -R out/. captures/
 cp ci.log captures/logs/ci.log 2>/dev/null || true

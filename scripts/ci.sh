@@ -71,6 +71,20 @@ shot() { # dir name scene
 stills() { # dir [subset]
   local dir=$1 subset=${2:-full}
   local BGS="white black grey checker stripes hstripes split colorbars gradient"
+  # warm-up launch so the first real shot is not the launch screen
+  shot $dir warmup plain:white; rm -f $dir/warmup.*
+  if [ "$subset" = lum ]; then
+    for g in g0 g16 g32 g48 g64 g96 g128 g160 g192 g224 g255; do
+      for v in regular clear; do shot $dir shapes-$g-$v shapes:$g:$v; done
+    done
+    for c in cff0000 c00ff00 c0000ff cffff00 c3366cc ccc6633 c808080; do
+      for v in regular clear tinted; do shot $dir shapes-$c-$v shapes:$c:$v; done
+    done
+    for g in g64 g128 g192; do
+      for v in regular clear; do shot $dir sizes-$g-$v sizes:$g:$v; done
+    done
+    return
+  fi
   if [ "$subset" = full ]; then
     for bg in $BGS; do shot $dir plain-$bg plain:$bg; done
     for bg in $BGS; do
@@ -158,6 +172,15 @@ for r in json.load(sys.stdin)["runtimes"]:
 
 # --- Stills ---------------------------------------------------------------
 accessibility_dump initial
+for MODE in light dark; do
+  log "luminance stills $MODE"
+  xcrun simctl ui "$UDID" appearance $MODE
+  sleep 2
+  stills $OUT/lum/$MODE lum
+done
+push_partial lum
+if [ "${LUM_ONLY:-0}" = 1 ]; then echo "lum only" > $OUT/LUM_DONE; exit 0; fi
+
 for MODE in light dark; do
   log "stills $MODE"
   xcrun simctl ui "$UDID" appearance $MODE

@@ -31,6 +31,13 @@ enum Backgrounds {
         "gradient": "r = round(255*x/(w-1)), g = round(255*y/(h-1)), b = 255 - r",
     ]
 
+    static func definition(_ name: String) -> String {
+        if let d = definitions[name] { return d }
+        if name.hasPrefix("g") { return "uniform grey rgb(\(name.dropFirst()),\(name.dropFirst()),\(name.dropFirst()))" }
+        if name.hasPrefix("c") { return "uniform colour #\(name.dropFirst())" }
+        return ""
+    }
+
     static func pixel(_ name: String, _ x: Int, _ y: Int, _ w: Int, _ h: Int, _ s: Int) -> (UInt8, UInt8, UInt8) {
         switch name {
         case "white": return (255, 255, 255)
@@ -59,6 +66,14 @@ enum Backgrounds {
             let g = UInt8((255.0 * Double(y) / Double(max(1, h - 1))).rounded())
             return (r, g, 255 - r)
         default:
+            // "g<level>": uniform grey of that 0-255 level, e.g. g64.
+            // "c<RRGGBB>": uniform colour, e.g. cff0000.
+            if name.hasPrefix("g"), let v = Int(name.dropFirst()), (0...255).contains(v) {
+                return (UInt8(v), UInt8(v), UInt8(v))
+            }
+            if name.hasPrefix("c"), name.count == 7, let v = Int(name.dropFirst(), radix: 16) {
+                return (UInt8((v >> 16) & 255), UInt8((v >> 8) & 255), UInt8(v & 255))
+            }
             return (255, 0, 255)
         }
     }

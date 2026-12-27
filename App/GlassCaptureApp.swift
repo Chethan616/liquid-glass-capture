@@ -96,7 +96,7 @@ enum FrameWriter {
             "scene": spec.raw,
             "kind": spec.kind,
             "background": spec.bg,
-            "backgroundDefinition": Backgrounds.definitions[spec.bg] ?? "",
+            "backgroundDefinition": Backgrounds.definition(spec.bg),
             "variant": spec.variant,
             "variantAPI": GlassVariant.descriptions[spec.variant] ?? "",
             "colorScheme": scheme == .dark ? "dark" : "light",

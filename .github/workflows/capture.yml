@@ -9,6 +9,10 @@ on:
       - "scripts/**"
       - ".github/workflows/capture.yml"
   workflow_dispatch:
+    inputs:
+      lum_only:
+        description: "Only the luminance/colour stills"
+        default: "1"
 permissions:
   contents: write
 concurrency:
@@ -23,7 +27,7 @@ jobs:
       - name: Capture
         run: |
           set -o pipefail
-          bash scripts/ci.sh 2>&1 | tee ci.log
+          LUM_ONLY=${{ github.event_name == 'push' && '1' || inputs.lum_only }} bash scripts/ci.sh 2>&1 | tee ci.log
       - name: Commit captures
         if: always()
         run: bash scripts/commit.sh
