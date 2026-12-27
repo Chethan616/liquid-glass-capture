@@ -1,8 +1,6 @@
 {
     AXSDidResetD22Preferences = 1;
     AXSSystemUIProcessAppSmartInvertEnabledPreference = 0;
-    ApplicationAccessibilityEnabled = 0;
-    AutomationEnabled = 0;
     GrayscaleDisplay = 0;
     HearingAidCompliance = 0;
     InvertColorsEnabled = 0;

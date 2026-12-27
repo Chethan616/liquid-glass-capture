@@ -1,0 +1,77 @@
+runtimeRoot=/Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot
+/Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PreferenceBundles/ControlCenterSettings.bundle/ControlCenterSettingsTip-Pad-Dark-RTL.ca/main.caml
+/Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PreferenceBundles/ControlCenterSettings.bundle/ControlCenterSettingsTip-Phone-Dark-LTR.ca/main.caml
+/Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PreferenceBundles/ControlCenterSettings.bundle/ControlCenterSettingsTip-PhoneHomeButton-Light-LTR.ca/main.caml
+/Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PreferenceBundles/ControlCenterSettings.bundle/ControlCenterSettingsTip-Pad-Light-LTR.ca/main.caml
+/Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PreferenceBundles/ControlCenterSettings.bundle/ControlCenterSettingsTip-PhoneHomeButton-Dark-LTR.ca/main.caml
+/Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PreferenceBundles/ControlCenterSettings.bundle/ControlCenterSettingsTip-Phone-Light-LTR.ca/main.caml
+/Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PreferenceBundles/ControlCenterSettings.bundle/ControlCenterSettingsTip-Pad-Light-RTL.ca/main.caml
+/Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PreferenceBundles/ControlCenterSettings.bundle/ControlCenterSettingsTip-PhoneHomeButton-Light-RTL.ca/main.caml
+/Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PreferenceBundles/ControlCenterSettings.bundle/ControlCenterSettingsTip-Phone-Dark-RTL.ca/main.caml
+/Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PreferenceBundles/ControlCenterSettings.bundle/ControlCenterSettingsTip-Pad-Dark-LTR.ca/main.caml
+/Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PreferenceBundles/ControlCenterSettings.bundle/ControlCenterSettingsTip-Phone-Light-RTL.ca/main.caml
+/Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PreferenceBundles/ControlCenterSettings.bundle/ControlCenterSettingsTip-PhoneHomeButton-Dark-RTL.ca/main.caml
+## strings matches in display settings bundles
+# /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PreferenceBundles/DisplayAndBrightness.bundle
+_CodeSignature
+ar.lproj
+bg.lproj
+bn.lproj
+ca.lproj
+cs.lproj
+da.lproj
+de.lproj
+DisplayAndBrightness
+el.lproj
+en_AU.lproj
+en_GB.lproj
+en.lproj
+es_419.lproj
+es_US.lproj
+es.lproj
+fi.lproj
+fr_CA.lproj
+fr.lproj
+gu.lproj
+he.lproj
+hi.lproj
+hr.lproj
+hu.lproj
+id.lproj
+Info.plist
+it.lproj
+ja.lproj
+kk.lproj
+kn.lproj
+# /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PreferenceBundles/AccessibilitySettings.bundle
+_CodeSignature
+AccessibilitySettings
+ar.lproj
+Assets.car
+AssistiveTouchIdleOpacitySettings.plist
+ASTMouseDeviceConfig.plist
+bg.lproj
+bn.lproj
+BrailleBluetoothDeviceConfig.plist
+BrailleScreenInput.plist
+BrailleUI.plist
+ca.lproj
+CallAudioRoutingSettings.plist
+CaptioningStyle.plist
+cs.lproj
+da.lproj
+de.lproj
+DetectorSettings.plist
+DisplayFilterColorSettings.plist
+el.lproj
+en_AU.lproj
+en_GB.lproj
+en.lproj
+es_419.lproj
+es_US.lproj
+es.lproj
+fi.lproj
+fr_CA.lproj
+fr.lproj
+FullKeyboardAccessSettings.plist
+find: stdout: Undefined error: 0

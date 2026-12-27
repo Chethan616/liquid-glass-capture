@@ -1,2 +1,2 @@
-runtime=com.apple.CoreSimulator.SimRuntime.iOS-26-5 device=iPhone 17 Pro udid=F0ADDB74-7F64-44BE-BC37-854D48E953B9
+runtime=com.apple.CoreSimulator.SimRuntime.iOS-26-5 device=iPhone 17 Pro udid=614DAB23-3212-485E-BAA9-32122AC219C4
 iOS 26.5 (26.5 - 23F77) - com.apple.CoreSimulator.SimRuntime.iOS-26-5

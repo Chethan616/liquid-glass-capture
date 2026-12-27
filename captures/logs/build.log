@@ -1,9 +1,9 @@
 Command line invocation:
-    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild -project GlassCapture.xcodeproj -scheme GlassCapture -destination id=F0ADDB74-7F64-44BE-BC37-854D48E953B9 -derivedDataPath build build-for-testing
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild -project GlassCapture.xcodeproj -scheme GlassCapture -destination id=614DAB23-3212-485E-BAA9-32122AC219C4 -derivedDataPath build build-for-testing
 
 --- xcodebuild: WARNING: Using the first of multiple matching destinations:
-{ platform:iOS Simulator, arch:arm64, id:F0ADDB74-7F64-44BE-BC37-854D48E953B9, OS:26.5, name:GlassCap }
-{ platform:iOS Simulator, arch:x86_64, id:F0ADDB74-7F64-44BE-BC37-854D48E953B9, OS:26.5, name:GlassCap }
+{ platform:iOS Simulator, arch:arm64, id:614DAB23-3212-485E-BAA9-32122AC219C4, OS:26.5, name:GlassCap }
+{ platform:iOS Simulator, arch:x86_64, id:614DAB23-3212-485E-BAA9-32122AC219C4, OS:26.5, name:GlassCap }
 ComputePackagePrebuildTargetDependencyGraph
 
 Prepare packages
@@ -31,8 +31,8 @@ ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/X
 
 ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
 
-Build description signature: 016c989d7603bcf59623950f2fa72905
-Build description path: /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/XCBuildData/016c989d7603bcf59623950f2fa72905.xcbuilddata
+Build description signature: 612993718673bece8556025398adb880
+Build description path: /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/XCBuildData/612993718673bece8556025398adb880.xcbuilddata
 CreateBuildDirectory /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products
     cd /Users/runner/work/liquid-glass-capture/liquid-glass-capture/GlassCapture.xcodeproj
     builtin-create-build-directory /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products
@@ -220,43 +220,43 @@ SwiftDriver GlassCapture normal arm64 com.apple.xcode.tools.swift.compiler (in t
     cd /Users/runner/work/liquid-glass-capture/liquid-glass-capture
     builtin-SwiftDriver -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name GlassCapture -O @/Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCapture.build/Objects-normal/arm64/GlassCapture.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios26.0-simulator -g -module-cache-path /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator -F /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCapture.build/Objects-normal/arm64/GlassCapture-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCapture.build/Objects-normal/arm64/GlassCapture.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCapture.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCapture.build/Objects-normal/arm64/GlassCapture_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCapture.build/GlassCapture-generated-files.hmap -Xcc -I/Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCapture.build/GlassCapture-own-target-headers.hmap -Xcc -I/Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCapture.build/GlassCapture-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCapture.build/GlassCapture-project-headers.hmap -Xcc -I/Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCapture.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCapture.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCapture.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCapture.build/Objects-normal/arm64/GlassCapture-Swift.h -working-directory /Users/runner/work/liquid-glass-capture/liquid-glass-capture -experimental-emit-module-separately -disable-cmo
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/SwiftShims-CVSFR50VZGJE3WBF58NP8TB6M.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/_Builtin_float-993GJ6TO2S4U5NKR4V5TXJFJW.pcm
-
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/_AvailabilityInternal-SNG66401ZVJZ47N62U5OUK8L.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/_Builtin_stddef-COW36SJBI03AXW9X1HSDR5SHX.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/_SwiftConcurrencyShims-27VSD0YPRR34PI51CEFQR7M5W.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/ptrcheck-DBAZROIC2CV8RPEWFWDXS8ETH.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/ptrauth-3M4XXLJUQJK8MQH45CMU84D0S.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/_Builtin_stdarg-98P98OA9OSLC2278KC4QEMD6P.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/_Builtin_stdbool-BUPUVZEOZGBH9EQD3I8FLOFHS.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/_DarwinFoundation1-8AD2YITREV2EUY4GKYFPPMPYU.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/SwiftShims-CVSFR50VZGJE3WBF58NP8TB6M.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/ptrcheck-DBAZROIC2CV8RPEWFWDXS8ETH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/_Builtin_stddef-COW36SJBI03AXW9X1HSDR5SHX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/_Builtin_stdarg-98P98OA9OSLC2278KC4QEMD6P.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/DeveloperToolsSupport-22HLY3BD42PJ73042L356VSK2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/_Builtin_float-993GJ6TO2S4U5NKR4V5TXJFJW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/_DarwinFoundation1-8AD2YITREV2EUY4GKYFPPMPYU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/ptrauth-3M4XXLJUQJK8MQH45CMU84D0S.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/_SwiftConcurrencyShims-27VSD0YPRR34PI51CEFQR7M5W.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/_Builtin_limits-89H96RZWFYJSHM661UVUTUYQF.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/_DarwinFoundation2-CM88BY7FA34GW1XYJQBPH5HOD.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/sys_types-8PVAMIHF11IYH3L6H3GPRO1OR.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/_Builtin_tgmath-8YG9Z1YKS4OKL2KZ0VV9ROI28.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/_Builtin_stdint-1HSVF8B4ZSAD3AHFKZ2K970HS.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/_Builtin_tgmath-8YG9Z1YKS4OKL2KZ0VV9ROI28.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/_Builtin_stdatomic-CQJ6G34ZPK2N6IOM7J3O6388M.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/sys_types-8PVAMIHF11IYH3L6H3GPRO1OR.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/_DarwinFoundation3-3DF6CS28EZ0TKQFDM1IIJILYQ.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/_Builtin_intrinsics-6K80LZM6Y395OSTB7HP49WXPP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/_Builtin_stdatomic-CQJ6G34ZPK2N6IOM7J3O6388M.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/_Builtin_inttypes-5TJ97HXP9W7UCPYJVJEC93KCN.pcm
 
@@ -270,15 +270,15 @@ SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/os_object-AN6YG0NR6JP2FSFOX4ZKHU43.pcm
 
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/Spatial-ASM4G6RKB8R6Q5MNPUMFRYKWG.pcm
+
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/os_workgroup-4AFZ90TVKALK0KPYV7SEELG53.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/Dispatch-C0V0J66WP4HVDIVOSU7HKTHPB.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/Spatial-ASM4G6RKB8R6Q5MNPUMFRYKWG.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/CoreFoundation-CNGGMYTSZCQFOEF0JLGC1RDT2.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/XPC-89N4CD5HEFMB4QZ6JC2HVWDC1.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/CoreFoundation-CNGGMYTSZCQFOEF0JLGC1RDT2.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/os-DJC1FW1OXQ9R4OO8I9PLCN331.pcm
 
@@ -294,37 +294,37 @@ SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/CoreText-1AP0S8L5ATXFALUZ794KSUH59.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/CoreTransferable-A2QYZOQRX96X46F2FYYOQXF7G.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/IOSurface-4MX7G6NO9XKQSNPQO4FY7YEYP.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/OpenGLES-NU0UD8T501UJ46TIRMV5NIJH.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/OSLog-7XK9FFVLGAKDAW442DNMA8N26.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/CoreData-6BYCQZMF429A8H8L6CKR26826.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/IOSurface-4MX7G6NO9XKQSNPQO4FY7YEYP.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/UserNotifications-4LILP0XZK4MWAADN89FAGE98T.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/DataDetection-1VY8NX06DXLFW7P6G9L9NRT7Q.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/UniformTypeIdentifiers-EK9H2PAYBDOCM4SFKRMN4ZF7S.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/Symbols-5TO4CPTN1HOPBD7XFA5JROZ0R.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/UIUtilities-2645ZQ2KCU2VIANHZO7T02X77.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/Metal-BINILB6HFB0PAHORSFIRR1OBS.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/DataDetection-1VY8NX06DXLFW7P6G9L9NRT7Q.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/Accessibility-7DHHP9LPW02WIFIP7K27AD1ZG.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/FileProvider-BNAVQPCIQX4FY7KA1XI333P8W.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/UserNotifications-4LILP0XZK4MWAADN89FAGE98T.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/CoreTransferable-A2QYZOQRX96X46F2FYYOQXF7G.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/OSLog-7XK9FFVLGAKDAW442DNMA8N26.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/UniformTypeIdentifiers-EK9H2PAYBDOCM4SFKRMN4ZF7S.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/Accessibility-7DHHP9LPW02WIFIP7K27AD1ZG.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/OpenGLES-NU0UD8T501UJ46TIRMV5NIJH.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/CoreVideo-8TYL3NROI24S9WFUL57ZPF0N1.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/Symbols-5TO4CPTN1HOPBD7XFA5JROZ0R.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/QuartzCore-BGUG5A06VEJ6ZV7X7QTA8GHC0.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/CoreImage-88ZPZMFAR6BQC8OQF5YMB216K.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/QuartzCore-BGUG5A06VEJ6ZV7X7QTA8GHC0.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/SwiftUICore-2KOS59T1I5MYJCTB7EVBU8HEJ.pcm
 
@@ -351,7 +351,7 @@ SwiftCompile normal arm64 Compiling\ Backgrounds.swift /Users/runner/work/liquid
 SwiftCompile normal arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/App/Backgrounds.swift (in target 'GlassCapture' from project 'GlassCapture')
     cd /Users/runner/work/liquid-glass-capture/liquid-glass-capture
     
-/Users/runner/work/liquid-glass-capture/liquid-glass-capture/App/Backgrounds.swift:97:31: warning: 'main' was deprecated in iOS 26.0: Use a UIScreen instance found through context instead (i.e, view.window.windowScene.screen), or for properties like UIScreen.scale with trait equivalents, use a traitCollection found through context.
+/Users/runner/work/liquid-glass-capture/liquid-glass-capture/App/Backgrounds.swift:112:31: warning: 'main' was deprecated in iOS 26.0: Use a UIScreen instance found through context instead (i.e, view.window.windowScene.screen), or for properties like UIScreen.scale with trait equivalents, use a traitCollection found through context.
         let screen = UIScreen.main
                               ^
 
@@ -426,21 +426,13 @@ SwiftDriver GlassCaptureUITests normal arm64 com.apple.xcode.tools.swift.compile
     cd /Users/runner/work/liquid-glass-capture/liquid-glass-capture
     builtin-SwiftDriver -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name GlassCaptureUITests -Onone @/Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCaptureUITests.build/Objects-normal/arm64/GlassCaptureUITests.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios26.0-simulator -g -module-cache-path /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/Developer/Library/Frameworks -parse-as-library -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCaptureUITests.build/Objects-normal/arm64/GlassCaptureUITests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCaptureUITests.build/Objects-normal/arm64/GlassCaptureUITests.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCaptureUITests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCaptureUITests.build/Objects-normal/arm64/GlassCaptureUITests_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCaptureUITests.build/GlassCaptureUITests-generated-files.hmap -Xcc -I/Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCaptureUITests.build/GlassCaptureUITests-own-target-headers.hmap -Xcc -I/Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCaptureUITests.build/GlassCaptureUITests-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCaptureUITests.build/GlassCaptureUITests-project-headers.hmap -Xcc -I/Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCaptureUITests.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCaptureUITests.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCaptureUITests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCaptureUITests.build/Objects-normal/arm64/GlassCaptureUITests-Swift.h -working-directory /Users/runner/work/liquid-glass-capture/liquid-glass-capture -experimental-emit-module-separately -disable-cmo
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/ptrcheck-C6AFMUDHRZ8EM494BTZ1Y81AB.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/SwiftShims-1P5BW98QA2KBYBK7MCDO84687.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/DeveloperToolsSupport-DCVC859XNBHEQYWTA36QHNF6R.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/_Builtin_stdbool-6BU9LM9QF1L7QNKM88IIHC8KG.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/ptrauth-48OJPCU5RI1WH390K4XDTUSHT.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/_SwiftConcurrencyShims-A1JY2B3SX7JYWMKBA5ND3FKHC.pcm
-
-SwiftDriverJobDiscovery normal arm64 Compiling Backgrounds.swift (in target 'GlassCapture' from project 'GlassCapture')
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/DeveloperToolsSupport-DCVC859XNBHEQYWTA36QHNF6R.pcm
-
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/_Builtin_float-7FX1956M7P8XEALMLD8N13ICZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/ptrauth-48OJPCU5RI1WH390K4XDTUSHT.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/_Builtin_stdarg-B3DG9U7B2A7YIDF6DK0377D5R.pcm
 
@@ -448,23 +440,31 @@ SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/_Builtin_stddef-5NG03QCJ92Y0AFLZUQVTW6YZ2.pcm
 
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/SwiftShims-1P5BW98QA2KBYBK7MCDO84687.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/_SwiftConcurrencyShims-A1JY2B3SX7JYWMKBA5ND3FKHC.pcm
+
+SwiftDriverJobDiscovery normal arm64 Compiling Backgrounds.swift (in target 'GlassCapture' from project 'GlassCapture')
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/ptrcheck-C6AFMUDHRZ8EM494BTZ1Y81AB.pcm
+
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/_DarwinFoundation1-5GKZQSUXTGMDIP82CABMIAPD1.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/_Builtin_limits-B3U8AUE2QAVQERLWJLSBBKRNX.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/_DarwinFoundation2-D8MOROB3Y1L14PAHKZR5FRAA7.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/sys_types-82BR40FZU0TSGS6SFULHAJLRG.pcm
-
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/_Builtin_tgmath-4YRA4QST0SYX5Q12VNQK0R4IL.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/_Builtin_stdint-69GFNT88CWBOXG13TMO0ZWFBD.pcm
 
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/sys_types-82BR40FZU0TSGS6SFULHAJLRG.pcm
+
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/_DarwinFoundation3-23VESKZ3AMRSXW6CGNB89X3EW.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/_Builtin_stdatomic-18ZWPBCEJASPMFZ4L34HS3IJZ.pcm
-
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/_Builtin_intrinsics-45MB106LXQI3F1HVGGX56M2AK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/_Builtin_stdatomic-18ZWPBCEJASPMFZ4L34HS3IJZ.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/_Builtin_inttypes-DI57504U62FTFMN1EUNG9E7V2.pcm
 
@@ -476,13 +476,13 @@ SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/MachO-3C2UZSKXMDZ5XNL577A8ZLD0V.pcm
 
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/Spatial-AOI2YTMFB6PHA082Y852ZLQ6B.pcm
+
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/os_object-7VS6AHLKDUWSYF4RDP5V0EDEB.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/os_workgroup-6G5M2HABX140HRBES1733AO27.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/Dispatch-8K58JLI1J56U0XS2608R7VN1L.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/Spatial-AOI2YTMFB6PHA082Y852ZLQ6B.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/XPC-D7BMA8RHXAXJMXMZ03JKYMFD9.pcm
 
@@ -492,49 +492,39 @@ SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/CFNetwork-72GZ2OQ8USPK4LLFMF8G1FZYQ.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/Security-DDIB2R494LIULM6SKI1XR0KZI.pcm
-
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/CoreGraphics-AFWBEB7HFFF7CKO9HHRTI3PHV.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/Foundation-5XL7OIBF3GA7DETJL7M8KKWF1.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/ImageIO-CHFO1YUXTLPFOZ5VDQ3AFEG8C.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/Security-DDIB2R494LIULM6SKI1XR0KZI.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/CoreText-5D3B6HZDHE4ZQTAZBSY93PL8D.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/CoreTransferable-28VWAACBH6KFC6U77AKEHSRBF.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/ImageIO-CHFO1YUXTLPFOZ5VDQ3AFEG8C.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/OpenGLES-46WWP6OBK3WTJ519RAEV0IH8B.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/Symbols-8E03L379A8FDV2IGI7OISD2VO.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/Accessibility-DXR8MKC85DCB91A6RMEQW4PR2.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/Foundation-5XL7OIBF3GA7DETJL7M8KKWF1.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/UIUtilities-5ANXAMO9KIXWWJ4LOPR7V2QX9.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/UniformTypeIdentifiers-3CGDJODSQMU3RF3M8FI5PGD70.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/IOSurface-8C3NGD41DHLJUIVFQ06XHQAPN.pcm
-
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/UserNotifications-1OJUPVQYDAXKHIUM749UDJIVG.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/FileProvider-3I4SQ3SXV7VDGFYOI3ZOVV54P.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/OpenGLES-46WWP6OBK3WTJ519RAEV0IH8B.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/Accessibility-DXR8MKC85DCB91A6RMEQW4PR2.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/DataDetection-19L2THI8LHF0ZO9D58U81Q86H.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/Metal-7CQ4K9VDRU16INL8TB0DZD6RQ.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/CoreTransferable-28VWAACBH6KFC6U77AKEHSRBF.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/OSLog-BEOF0M9M08WUOUDF28THKF07J.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/FileProvider-3I4SQ3SXV7VDGFYOI3ZOVV54P.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/CoreVideo-3QME14N0AALGI5GZIQ964KATA.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/Symbols-8E03L379A8FDV2IGI7OISD2VO.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/QuartzCore-27Y7BS0LJQXZ5Q6TMVGM8V8JZ.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/CoreImage-DQV8FYXD2WEW8JA95EM7KQ3DN.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/SwiftUICore-8RIDHH91DE9AOMJ2PXEVBDYGD.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/UniformTypeIdentifiers-3CGDJODSQMU3RF3M8FI5PGD70.pcm
 
 SwiftDriverJobDiscovery normal arm64 Compiling GlassCaptureApp.swift (in target 'GlassCapture' from project 'GlassCapture')
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/IOSurface-8C3NGD41DHLJUIVFQ06XHQAPN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/OSLog-BEOF0M9M08WUOUDF28THKF07J.pcm
 
 SwiftDriver\ Compilation GlassCapture normal arm64 com.apple.xcode.tools.swift.compiler (in target 'GlassCapture' from project 'GlassCapture')
     cd /Users/runner/work/liquid-glass-capture/liquid-glass-capture
@@ -544,26 +534,34 @@ Ld /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Prod
     cd /Users/runner/work/liquid-glass-capture/liquid-glass-capture
     /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios26.0-simulator -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator -F/Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator -filelist /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCapture.build/Objects-normal/arm64/GlassCapture.LinkFileList -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCapture.build/Objects-normal/arm64/GlassCapture_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCapture.build/Objects-normal/arm64/GlassCapture_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCapture.build/Objects-normal/arm64/GlassCapture.swiftmodule @/Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCapture.build/Objects-normal/arm64/GlassCapture-linker-args.resp -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCapture.build/GlassCapture.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCapture.build/GlassCapture.app-Simulated.xcent.der -Xlinker -no_adhoc_codesign -o /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCapture.app/GlassCapture
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/UIKit-D1G02QQTM1YDEBH1VZUFODNBD.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/Metal-7CQ4K9VDRU16INL8TB0DZD6RQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/CoreVideo-3QME14N0AALGI5GZIQ964KATA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/QuartzCore-27Y7BS0LJQXZ5Q6TMVGM8V8JZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/CoreImage-DQV8FYXD2WEW8JA95EM7KQ3DN.pcm
 
 ExtractAppIntentsMetadata (in target 'GlassCapture' from project 'GlassCapture')
     cd /Users/runner/work/liquid-glass-capture/liquid-glass-capture
-    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.m86Fw4/Metal.xctoolchain --module-name GlassCapture --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 26.0 --bundle-identifier io.github.chethan616.GlassCapture --output /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCapture.app --target-triple arm64-apple-ios26.0-simulator --binary-file /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCapture.app/GlassCapture --dependency-file /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCapture.build/Objects-normal/arm64/GlassCapture_dependency_info.dat --stringsdata-file /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCapture.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCapture.build/Objects-normal/arm64/GlassCapture.SwiftFileList --metadata-file-list /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCapture.build/GlassCapture.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCapture.build/GlassCapture.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCapture.build/Objects-normal/arm64/GlassCapture.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
-2026-12-27 20:37:54.475 appintentsmetadataprocessor[5530:21523] Starting appintentsmetadataprocessor export
-2026-12-27 20:37:54.502 appintentsmetadataprocessor[5530:21523] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.2LY1TY/Metal.xctoolchain --module-name GlassCapture --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 26.0 --bundle-identifier io.github.chethan616.GlassCapture --output /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCapture.app --target-triple arm64-apple-ios26.0-simulator --binary-file /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCapture.app/GlassCapture --dependency-file /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCapture.build/Objects-normal/arm64/GlassCapture_dependency_info.dat --stringsdata-file /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCapture.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCapture.build/Objects-normal/arm64/GlassCapture.SwiftFileList --metadata-file-list /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCapture.build/GlassCapture.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCapture.build/GlassCapture.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCapture.build/Objects-normal/arm64/GlassCapture.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-27 21:33:41.504 appintentsmetadataprocessor[4814:19427] Starting appintentsmetadataprocessor export
+2026-12-27 21:33:41.558 appintentsmetadataprocessor[4814:19427] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
 
 CopySwiftLibs /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCapture.app (in target 'GlassCapture' from project 'GlassCapture')
     cd /Users/runner/work/liquid-glass-capture/liquid-glass-capture
-    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCapture.app/GlassCapture --scan-folder /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCapture.app/Frameworks --scan-folder /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCapture.app/PlugIns --scan-folder /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCapture.app/SystemExtensions --scan-folder /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCapture.app/Extensions --platform iphonesimulator --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.m86Fw4/Metal.xctoolchain --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCapture.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCapture.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCapture.app/GlassCapture --scan-folder /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCapture.app/Frameworks --scan-folder /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCapture.app/PlugIns --scan-folder /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCapture.app/SystemExtensions --scan-folder /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCapture.app/Extensions --platform iphonesimulator --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.2LY1TY/Metal.xctoolchain --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCapture.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCapture.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/SwiftUICore-8RIDHH91DE9AOMJ2PXEVBDYGD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/ModuleCache.noindex/UIKit-D1G02QQTM1YDEBH1VZUFODNBD.pcm
 
 AppIntentsSSUTraining (in target 'GlassCapture' from project 'GlassCapture')
     cd /Users/runner/work/liquid-glass-capture/liquid-glass-capture
     /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCapture.app/Info.plist --temp-dir-path /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCapture.build/ssu --bundle-id io.github.chethan616.GlassCapture --product-path /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCapture.app --extracted-metadata-path /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCapture.app/Metadata.appintents --metadata-file-list /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCapture.build/GlassCapture.DependencyMetadataFileList --source-file /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCapture.app/Info.plist --archive-ssu-assets
-2026-12-27 20:37:54.643 appintentsnltrainingprocessor[5542:21553] Parsing options for appintentsnltrainingprocessor
-2026-12-27 20:37:54.649 appintentsnltrainingprocessor[5542:21553] Starting AppIntents SSU YAML Generation
-2026-12-27 20:37:54.658 appintentsnltrainingprocessor[5542:21553] No AppShortcuts found - Skipping.
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCUIAutomation-3HJTV5Y52E3X0H0XYHTJ0DPSI.pcm
+2026-12-27 21:33:41.699 appintentsnltrainingprocessor[4817:19436] Parsing options for appintentsnltrainingprocessor
+2026-12-27 21:33:41.701 appintentsnltrainingprocessor[4817:19436] Starting AppIntents SSU YAML Generation
+2026-12-27 21:33:41.711 appintentsnltrainingprocessor[4817:19436] No AppShortcuts found - Skipping.
 
 CodeSign /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCapture.app (in target 'GlassCapture' from project 'GlassCapture')
     cd /Users/runner/work/liquid-glass-capture/liquid-glass-capture
@@ -587,6 +585,8 @@ Touch /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/P
 ProcessInfoPlistFile /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCaptureUITests-Runner.app/PlugIns/GlassCaptureUITests.xctest/Info.plist /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCaptureUITests.build/empty-GlassCaptureUITests.plist (in target 'GlassCaptureUITests' from project 'GlassCapture')
     cd /Users/runner/work/liquid-glass-capture/liquid-glass-capture
     builtin-infoPlistUtility /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCaptureUITests.build/empty-GlassCaptureUITests.plist -producttype com.apple.product-type.bundle.ui-testing -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCaptureUITests.build/ProductTypeInfoPlistAdditions.plist -o /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCaptureUITests-Runner.app/PlugIns/GlassCaptureUITests.xctest/Info.plist
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCUIAutomation-3HJTV5Y52E3X0H0XYHTJ0DPSI.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCTest-9BT2088670TY90PTXPZIOLBAT.pcm
 
@@ -643,24 +643,20 @@ Ld /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Prod
 
 ExtractAppIntentsMetadata (in target 'GlassCaptureUITests' from project 'GlassCapture')
     cd /Users/runner/work/liquid-glass-capture/liquid-glass-capture
-    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.m86Fw4/Metal.xctoolchain --module-name GlassCaptureUITests --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 26.0 --bundle-identifier io.github.chethan616.GlassCaptureUITests --output /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCaptureUITests-Runner.app/PlugIns/GlassCaptureUITests.xctest --target-triple arm64-apple-ios26.0-simulator --binary-file /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCaptureUITests-Runner.app/PlugIns/GlassCaptureUITests.xctest/GlassCaptureUITests --dependency-file /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCaptureUITests.build/Objects-normal/arm64/GlassCaptureUITests_dependency_info.dat --stringsdata-file /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCaptureUITests.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCaptureUITests.build/Objects-normal/arm64/GlassCaptureUITests.SwiftFileList --metadata-file-list /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCaptureUITests.build/GlassCaptureUITests.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCaptureUITests.build/GlassCaptureUITests.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCaptureUITests.build/Objects-normal/arm64/GlassCaptureUITests.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
-2026-12-27 20:38:01.247 appintentsmetadataprocessor[5674:21923] Starting appintentsmetadataprocessor export
-2026-12-27 20:38:01.251 appintentsmetadataprocessor[5674:21923] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.2LY1TY/Metal.xctoolchain --module-name GlassCaptureUITests --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 26.0 --bundle-identifier io.github.chethan616.GlassCaptureUITests --output /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCaptureUITests-Runner.app/PlugIns/GlassCaptureUITests.xctest --target-triple arm64-apple-ios26.0-simulator --binary-file /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCaptureUITests-Runner.app/PlugIns/GlassCaptureUITests.xctest/GlassCaptureUITests --dependency-file /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCaptureUITests.build/Objects-normal/arm64/GlassCaptureUITests_dependency_info.dat --stringsdata-file /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCaptureUITests.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCaptureUITests.build/Objects-normal/arm64/GlassCaptureUITests.SwiftFileList --metadata-file-list /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCaptureUITests.build/GlassCaptureUITests.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCaptureUITests.build/GlassCaptureUITests.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCaptureUITests.build/Objects-normal/arm64/GlassCaptureUITests.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-27 21:33:48.772 appintentsmetadataprocessor[4843:19605] Starting appintentsmetadataprocessor export
+2026-12-27 21:33:48.777 appintentsmetadataprocessor[4843:19605] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
 
 CopySwiftLibs /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCaptureUITests-Runner.app/PlugIns/GlassCaptureUITests.xctest (in target 'GlassCaptureUITests' from project 'GlassCapture')
     cd /Users/runner/work/liquid-glass-capture/liquid-glass-capture
-    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCaptureUITests-Runner.app/PlugIns/GlassCaptureUITests.xctest/GlassCaptureUITests --scan-folder /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCaptureUITests-Runner.app/PlugIns/GlassCaptureUITests.xctest/Frameworks --scan-folder /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCaptureUITests-Runner.app/PlugIns/GlassCaptureUITests.xctest/PlugIns --scan-folder /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCaptureUITests-Runner.app/PlugIns/GlassCaptureUITests.xctest/SystemExtensions --scan-folder /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCaptureUITests-Runner.app/PlugIns/GlassCaptureUITests.xctest/Extensions --platform iphonesimulator --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.m86Fw4/Metal.xctoolchain --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCaptureUITests-Runner.app/PlugIns/GlassCaptureUITests.xctest/Frameworks --strip-bitcode --scan-executable /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCaptureUITests.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCaptureUITests-Runner.app/PlugIns/GlassCaptureUITests.xctest/GlassCaptureUITests --scan-folder /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCaptureUITests-Runner.app/PlugIns/GlassCaptureUITests.xctest/Frameworks --scan-folder /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCaptureUITests-Runner.app/PlugIns/GlassCaptureUITests.xctest/PlugIns --scan-folder /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCaptureUITests-Runner.app/PlugIns/GlassCaptureUITests.xctest/SystemExtensions --scan-folder /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCaptureUITests-Runner.app/PlugIns/GlassCaptureUITests.xctest/Extensions --platform iphonesimulator --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.2LY1TY/Metal.xctoolchain --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCaptureUITests-Runner.app/PlugIns/GlassCaptureUITests.xctest/Frameworks --strip-bitcode --scan-executable /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCaptureUITests.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
 
 AppIntentsSSUTraining (in target 'GlassCaptureUITests' from project 'GlassCapture')
     cd /Users/runner/work/liquid-glass-capture/liquid-glass-capture
     /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCaptureUITests-Runner.app/PlugIns/GlassCaptureUITests.xctest/Info.plist --temp-dir-path /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCaptureUITests.build/ssu --bundle-id io.github.chethan616.GlassCaptureUITests --product-path /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCaptureUITests-Runner.app/PlugIns/GlassCaptureUITests.xctest --extracted-metadata-path /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCaptureUITests-Runner.app/PlugIns/GlassCaptureUITests.xctest/Metadata.appintents --metadata-file-list /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Intermediates.noindex/GlassCapture.build/Debug-iphonesimulator/GlassCaptureUITests.build/GlassCaptureUITests.DependencyMetadataFileList --source-file /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCaptureUITests-Runner.app/PlugIns/GlassCaptureUITests.xctest/Info.plist --archive-ssu-assets
-2026-12-27 20:38:01.296 appintentsnltrainingprocessor[5675:21924] Parsing options for appintentsnltrainingprocessor
-2026-12-27 20:38:01.297 appintentsnltrainingprocessor[5675:21924] Starting AppIntents SSU YAML Generation
-2026-12-27 20:38:01.297 appintentsnltrainingprocessor[5675:21924] No AppShortcuts found - Skipping.
-
-MkDir /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCaptureUITests-Runner.app (in target 'GlassCaptureUITests' from project 'GlassCapture')
-    cd /Users/runner/work/liquid-glass-capture/liquid-glass-capture
-    /bin/mkdir -p /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCaptureUITests-Runner.app
+2026-12-27 21:33:48.826 appintentsnltrainingprocessor[4844:19607] Parsing options for appintentsnltrainingprocessor
+2026-12-27 21:33:48.827 appintentsnltrainingprocessor[4844:19607] Starting AppIntents SSU YAML Generation
+2026-12-27 21:33:48.827 appintentsnltrainingprocessor[4844:19607] No AppShortcuts found - Skipping.
 
 CopyAndPreserveArchs /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCaptureUITests-Runner.app/GlassCaptureUITests-Runner (in target 'GlassCaptureUITests' from project 'GlassCapture')
     cd /Users/runner/work/liquid-glass-capture/liquid-glass-capture
@@ -669,6 +665,10 @@ CopyAndPreserveArchs /Users/runner/work/liquid-glass-capture/liquid-glass-captur
 CopyPlistFile /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCaptureUITests-Runner.app/Info.plist /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/Info.plist (in target 'GlassCaptureUITests' from project 'GlassCapture')
     cd /Users/runner/work/liquid-glass-capture/liquid-glass-capture
     builtin-copyPlist --validate --convert xml1 --macro-expansion WRAPPEDPRODUCTNAME GlassCaptureUITests-Runner --macro-expansion WRAPPEDPRODUCTBUNDLEIDENTIFIER io.github.chethan616.GlassCaptureUITests.xctrunner --macro-expansion TESTPRODUCTNAME GlassCaptureUITests --macro-expansion TESTPRODUCTBUNDLEIDENTIFIER io.github.chethan616.GlassCaptureUITests --copy-value UIDeviceFamily /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCaptureUITests-Runner.app/PlugIns/GlassCaptureUITests.xctest/Info.plist --outdir /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCaptureUITests-Runner.app -- /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/Info.plist
+
+MkDir /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCaptureUITests-Runner.app (in target 'GlassCaptureUITests' from project 'GlassCapture')
+    cd /Users/runner/work/liquid-glass-capture/liquid-glass-capture
+    /bin/mkdir -p /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCaptureUITests-Runner.app
 
 Copy /Users/runner/work/liquid-glass-capture/liquid-glass-capture/build/Build/Products/Debug-iphonesimulator/GlassCaptureUITests-Runner.app/PkgInfo /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/PkgInfo (in target 'GlassCaptureUITests' from project 'GlassCapture')
     cd /Users/runner/work/liquid-glass-capture/liquid-glass-capture
