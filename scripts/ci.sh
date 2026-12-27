@@ -99,6 +99,22 @@ stills() { # dir [subset]
   fi
 }
 
+run_limited() { # seconds cmd...  (macOS has no coreutils timeout)
+  local secs=$1; shift
+  "$@" & local pid=$!
+  ( sleep "$secs"; kill -TERM $pid 2>/dev/null; sleep 5; kill -KILL $pid 2>/dev/null ) & local w=$!
+  wait $pid; local rc=$?
+  kill $w 2>/dev/null; wait $w 2>/dev/null
+  return $rc
+}
+
+push_partial() { # label
+  [ -n "${GITHUB_ACTIONS:-}" ] || return 0
+  log "pushing partial results: $1"
+  cp ci.log $OUT/logs/ci-partial.log 2>/dev/null || true
+  bash scripts/commit.sh "$1" > $OUT/logs/push-$1.log 2>&1 || log "partial push failed"
+}
+
 now() { python3 -c 'import time;print("%.3f"%time.time())'; }
 
 video() { # dir name test bg
@@ -108,7 +124,7 @@ video() { # dir name test bg
   local rp=$!
   sleep 2
   echo "RECORD_START_APPROX $(now)" > "$dir/$name.marks.txt"
-  TEST_RUNNER_CAPTURE_BG=$bg xcodebuild test-without-building -project GlassCapture.xcodeproj -scheme GlassCapture \
+  run_limited 240 env TEST_RUNNER_CAPTURE_BG=$bg xcodebuild test-without-building -project GlassCapture.xcodeproj -scheme GlassCapture \
     -destination "id=$UDID" -derivedDataPath build \
     -only-testing:GlassCaptureUITests/CaptureUITests/$test > $OUT/logs/test-$name.log 2>&1 || log "test $name reported failure"
   echo "RECORD_STOP_APPROX $(now)" >> "$dir/$name.marks.txt"
@@ -121,6 +137,25 @@ accessibility_dump() { # tag
   xcrun simctl spawn "$UDID" defaults read com.apple.Accessibility > $OUT/meta/ax-defaults-$1.txt 2>&1 || true
 }
 
+# --- Probe: where does the Liquid Glass Clear/Tinted setting live? ---------
+{
+  ROOT=$(xcrun simctl list runtimes -j | python3 -c '
+import json,sys
+for r in json.load(sys.stdin)["runtimes"]:
+    if r["identifier"]==sys.argv[1]: print(r.get("runtimeRoot",""))' "$RUNTIME")
+  echo "runtimeRoot=$ROOT"
+  for d in "$ROOT/System/Library/PreferenceBundles" "$ROOT/System/Library/PrivateFrameworks/AccessibilitySettingsLoader.framework"; do
+    [ -d "$d" ] || continue
+    grep -rIl -i -E "tinted|liquid ?glass|GlassAppearance|SolariumAppearance" "$d" 2>/dev/null | head -40
+  done
+  echo "## strings matches in display settings bundles"
+  for b in "$ROOT"/System/Library/PreferenceBundles/Display*.bundle "$ROOT"/System/Library/PreferenceBundles/AccessibilitySettings.bundle; do
+    [ -d "$b" ] || continue
+    echo "# $b"; ls "$b" | head -30
+    find "$b" -name "*.strings" -o -name "*.plist" -o -name "*.loctable" | xargs -I{} sh -c 'plutil -p "{}" 2>/dev/null | grep -i -E "tint|glass|clear" | head -20' 2>/dev/null | head -60
+  done
+} > $OUT/meta/probe-glass-setting.txt 2>&1
+
 # --- Stills ---------------------------------------------------------------
 accessibility_dump initial
 for MODE in light dark; do
@@ -129,6 +164,7 @@ for MODE in light dark; do
   sleep 2
   stills $OUT/$MODE full
   log "done stills $MODE: $(ls $OUT/$MODE/*.png | wc -l) png"
+  push_partial stills-$MODE
 done
 
 # --- Videos ---------------------------------------------------------------
@@ -145,6 +181,7 @@ for MODE in light dark; do
   video $OUT/video/$MODE toolbarmenu-checker testToolbarMenu checker
   video $OUT/video/$MODE merge-checker testMerge checker
   video $OUT/video/$MODE merge-gradient testMerge gradient
+  push_partial videos-$MODE
 done
 
 # --- Accessibility ---------------------------------------------------------
