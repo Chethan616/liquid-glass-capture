@@ -5,7 +5,7 @@ git config user.name chethan616
 git config user.email Chethan616@users.noreply.github.com
 mkdir -p ShellCapture/captures
 [ -d ShellCapture/out ] && cp -R ShellCapture/out/. ShellCapture/captures/
-cp ci.log ShellCapture/captures/ci.log 2>/dev/null || true
+mkdir -p ShellCapture/captures/logs; cp ci.log ShellCapture/captures/logs/ci-$(date -u +%H%M).txt 2>/dev/null || true
 echo "run ${GITHUB_RUN_ID:-local} sha ${GITHUB_SHA:-?} $(date -u)" > ShellCapture/captures/run.txt
 git add -A ShellCapture/captures
 git commit -q -m "Shell captures from run ${GITHUB_RUN_ID:-local}" || { echo "nothing to commit"; exit 0; }

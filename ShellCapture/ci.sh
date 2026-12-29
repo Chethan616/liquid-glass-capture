@@ -46,7 +46,9 @@ macshot() { # name scene [menu]
   return 0
 }
 
-if [ $MB -eq 0 ] && [ -n "$MACAPP" ]; then
+if [ "${SKIP_MAC:-0}" = 1 ]; then
+  log "mac skipped"
+elif [ $MB -eq 0 ] && [ -n "$MACAPP" ]; then
   for mode in light dark; do
     if [ $mode = dark ]; then v=true; else v=false; fi
     osascript -e "tell application \"System Events\" to tell appearance preferences to set dark mode to $v" > /dev/null 2>&1 || log "appearance $mode failed"
@@ -66,7 +68,7 @@ fi
 # ------------------------------------------------------------------ iPad
 RUNTIME=$(xcrun simctl list runtimes -j | python3 -c '
 import json,sys
-rs=[r for r in json.load(sys.stdin)["runtimes"] if r.get("platform")=="iOS" and r.get("isAvailable")]
+rs=[r for r in json.load(sys.stdin)["runtimes"] if r.get("platform")=="iOS" and r.get("isAvailable") and any("iPad" in d.get("name","") for d in r.get("supportedDeviceTypes",[]))]
 rs.sort(key=lambda r:[int(p) for p in r["version"].split(".")])
 print(rs[-1]["identifier"] if rs else "")')
 log "runtime: $RUNTIME"
