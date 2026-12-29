@@ -88,8 +88,10 @@ struct Root: View {
         }
         #else
         DispatchQueue.main.asyncAfter(deadline: .now() + 0.4) {
-            if let w = NSApp.windows.first(where: { $0.isVisible && $0.canBecomeMain }) {
-                w.setFrame(NSRect(x: 120, y: 120, width: 1180, height: 760), display: true)
+            if let w = NSApp.windows.first(where: { $0.isVisible && $0.canBecomeMain }),
+               let vf = (w.screen ?? NSScreen.main)?.visibleFrame {
+                let width = min(1180, vf.width - 24), height = min(760, vf.height - 16)
+                w.setFrame(NSRect(x: vf.minX + 12, y: vf.maxY - height - 8, width: width, height: height), display: true)
                 w.makeKeyAndOrderFront(nil)
             }
             NSApp.activate(ignoringOtherApps: true)

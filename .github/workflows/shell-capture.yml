@@ -22,7 +22,7 @@ jobs:
       - name: Capture
         run: |
           set -o pipefail
-          SKIP_MAC=1 bash ShellCapture/ci.sh 2>&1 | tee ci.log
+          SKIP_IPAD=1 bash ShellCapture/ci.sh 2>&1 | tee ci.log
       - name: Commit captures
         if: always()
         run: bash ShellCapture/commit.sh

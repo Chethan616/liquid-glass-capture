@@ -66,6 +66,7 @@ else
 fi
 
 # ------------------------------------------------------------------ iPad
+[ "${SKIP_IPAD:-0}" = 1 ] && { log "ipad skipped"; exit 0; }
 RUNTIME=$(xcrun simctl list runtimes -j | python3 -c '
 import json,sys
 rs=[r for r in json.load(sys.stdin)["runtimes"] if r.get("platform")=="iOS" and r.get("isAvailable") and any("iPad" in d.get("name","") for d in r.get("supportedDeviceTypes",[]))]
