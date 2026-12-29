@@ -1,0 +1,28 @@
+name: shell-capture
+on:
+  push:
+    branches: [viewer-study]
+    paths:
+      - "ShellCapture/App/**"
+      - "ShellCapture/project.yml"
+      - "ShellCapture/ci.sh"
+      - ".github/workflows/shell-capture.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: shell-capture
+  cancel-in-progress: true
+jobs:
+  capture:
+    runs-on: xcode-27
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Capture
+        run: |
+          set -o pipefail
+          bash ShellCapture/ci.sh 2>&1 | tee ci.log
+      - name: Commit captures
+        if: always()
+        run: bash ShellCapture/commit.sh
