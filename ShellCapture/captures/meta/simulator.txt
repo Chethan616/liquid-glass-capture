@@ -1,0 +1,1 @@
+runtime=com.apple.CoreSimulator.SimRuntime.iOS-27-2 device=iPad Pro 11-inch (M5) udid=3D2885B8-3B24-49A8-AC55-2F15E9D75D8A

@@ -5,8 +5,8 @@ Build settings from command line:
     CODE_SIGN_IDENTITY = -
 
 --- xcodebuild: WARNING: Using the first of multiple matching destinations:
-{ platform:macOS, arch:arm64, id:8019c575acd39468990ac64f0bb821de67655aeb, name:My Mac }
-{ platform:macOS, arch:x86_64, id:8019c575acd39468990ac64f0bb821de67655aeb, name:My Mac }
+{ platform:macOS, arch:arm64, id:af1023dd19b59e6346a7cf6b66664477173a90fa, name:My Mac }
+{ platform:macOS, arch:x86_64, id:af1023dd19b59e6346a7cf6b66664477173a90fa, name:My Mac }
 note: Using codesigning identity override: -
 ComputePackagePrebuildTargetDependencyGraph
 
@@ -33,15 +33,15 @@ ExecuteExternalTool /Applications/Xcode_27.3_Release_Candidate.app/Contents/Deve
 
 ExecuteExternalTool /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
 
-Build description signature: 1041c03df87468dcdfebcb77d637dcad
-Build description path: /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Intermediates.noindex/XCBuildData/1041c03df87468dcdfebcb77d637dcad.xcbuilddata
-CreateBuildDirectory /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/ModuleCache.noindex
-    cd /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/ShellCapture.xcodeproj
-    builtin-create-build-directory /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/ModuleCache.noindex
-
+Build description signature: 4d3e8b556771b2ba5bdeb6f5ba5d2070
+Build description path: /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Intermediates.noindex/XCBuildData/4d3e8b556771b2ba5bdeb6f5ba5d2070.xcbuilddata
 CreateBuildDirectory /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules
     cd /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/ShellCapture.xcodeproj
     builtin-create-build-directory /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/ModuleCache.noindex
+    cd /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/ShellCapture.xcodeproj
+    builtin-create-build-directory /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/ModuleCache.noindex
 
 CreateBuildDirectory /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/CompilationCache.noindex
     cd /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/ShellCapture.xcodeproj
@@ -190,47 +190,47 @@ SwiftDriver ShellCaptureMac normal arm64 com.apple.xcode.tools.swift.compiler (i
     cd /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture
     builtin-SwiftDriver -- /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name ShellCaptureMac -Onone @/Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Intermediates.noindex/ShellCapture.build/Debug/ShellCaptureMac.build/Objects-normal/arm64/ShellCaptureMac.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk -target arm64-apple-macos26.0 -g -module-cache-path /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Products/Debug -F /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Products/Debug -parse-as-library -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKStatCaches.noindex/macosx27.3-26C57-545062f4d70b55d4d45e72d08e9e5b4b.sdkstatcache -output-file-map /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Intermediates.noindex/ShellCapture.build/Debug/ShellCaptureMac.build/Objects-normal/arm64/ShellCaptureMac-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Intermediates.noindex/ShellCapture.build/Debug/ShellCaptureMac.build/Objects-normal/arm64/ShellCaptureMac.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Intermediates.noindex/ShellCapture.build/Debug/ShellCaptureMac.build/Objects-normal/arm64/ShellCaptureMac-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Intermediates.noindex/ShellCapture.build/Debug/ShellCaptureMac.build/Objects-normal/arm64/ShellCaptureMac_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Intermediates.noindex/ShellCapture.build/Debug/ShellCaptureMac.build/ShellCaptureMac-generated-files.hmap -Xcc -I/Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Intermediates.noindex/ShellCapture.build/Debug/ShellCaptureMac.build/ShellCaptureMac-own-target-headers.hmap -Xcc -I/Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Intermediates.noindex/ShellCapture.build/Debug/ShellCaptureMac.build/ShellCaptureMac-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Intermediates.noindex/ShellCapture.build/Debug/ShellCaptureMac.build/ShellCaptureMac-project-headers.hmap -Xcc -I/Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Products/Debug/include -Xcc -I/Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Intermediates.noindex/ShellCapture.build/Debug/ShellCaptureMac.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Intermediates.noindex/ShellCapture.build/Debug/ShellCaptureMac.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Intermediates.noindex/ShellCapture.build/Debug/ShellCaptureMac.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Intermediates.noindex/ShellCapture.build/Debug/ShellCaptureMac.build/Objects-normal/arm64/ShellCaptureMac-Swift.h -working-directory /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture -experimental-emit-module-separately -disable-cmo
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/_Builtin_float-SON7Q44X1753S7IYS34LXTG6.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/ptrauth-SC0VBRPM4PIO9RSEAYABBTOW.pcm
-
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/SwiftShims-477QVTDWCUBT5C65X2I71R4IB.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/ptrcheck-4U33L4KJ2JRTC6O19C87R4Q1G.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/_Builtin_stdarg-331R51Y5LKHU9VNRTHW8570XN.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/DeveloperToolsSupport-6EJKT3WMA8MT7NT1J6TLLAID9.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/_Builtin_stddef-6JG3W6BKBZU3IQZLWHMT7F0RV.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/_SwiftConcurrencyShims-47AQ51A3T7BO7OQLV98JRPA79.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/_Builtin_float-SON7Q44X1753S7IYS34LXTG6.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/_Builtin_stdbool-CXIE821ZR1R7N7VIHK0M626JF.pcm
 
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/_Builtin_stddef-6JG3W6BKBZU3IQZLWHMT7F0RV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/ptrcheck-4U33L4KJ2JRTC6O19C87R4Q1G.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/ptrauth-SC0VBRPM4PIO9RSEAYABBTOW.pcm
+
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/_AvailabilityInternal-3VBEHX8B35YTO1EM09UCBG02O.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/_SwiftConcurrencyShims-47AQ51A3T7BO7OQLV98JRPA79.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/_Builtin_stdarg-331R51Y5LKHU9VNRTHW8570XN.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/_DarwinFoundation1-9DS4XCC4240RA3DEBOYHYH8I9.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/_Builtin_limits-C59BUB9S99MPJUH7QPJD86QUT.pcm
-
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/_DarwinFoundation2-33HZUKMCFDSO37UFZHCXO8N75.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/_Builtin_limits-C59BUB9S99MPJUH7QPJD86QUT.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/sys_types-354LWRI69VLKHGZ6AD68BQA85.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/string_h-BVNR9QGV8FXL471N7BIBX286U.pcm
-
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/_Builtin_tgmath-294R2C9ZL56A8M53LF3K5VCRP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/string_h-BVNR9QGV8FXL471N7BIBX286U.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/_Builtin_stdint-6060TKTTMDQ6K30VWTMBWKH2U.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/_Builtin_stdatomic-3XRB2CFU8UZLZTK40ZSJOXZ4U.pcm
-
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/libDER-E46G09P3IFI4PGNBBE38VB3NI.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/_Builtin_intrinsics-7L7MAVEZHCETCQYHD2IYQAT5G.pcm
-
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/_DarwinFoundation3-469NKMSOGC73RZH9LYE789644.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/_Builtin_stdatomic-3XRB2CFU8UZLZTK40ZSJOXZ4U.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/_Builtin_intrinsics-7L7MAVEZHCETCQYHD2IYQAT5G.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/_Builtin_inttypes-48NIJDMCFAZD4K1UPN53HMG9V.pcm
 
@@ -238,13 +238,13 @@ SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/simd-4EPRH1UJ210LCZYD77H6UONML.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/MachO-2D705M43DTDOSSE5HZJ1OCM20.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/launch-AIFBF73K4FYRC09D4POX9ACKJ.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/CUPS-2IGPRC2GT5UUM7F31JS141K7Q.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/libkern-90PQPROF8Q8TEQUCBQN3PUCVW.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/CUPS-2IGPRC2GT5UUM7F31JS141K7Q.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/MachO-2D705M43DTDOSSE5HZJ1OCM20.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/launch-AIFBF73K4FYRC09D4POX9ACKJ.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/ObjectiveC-A94064GQYUJEZ9TDYM0518J4E.pcm
 
@@ -256,21 +256,21 @@ SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/Dispatch-6PKFPO4TQBORVMS53I0SWM4TF.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/CoreFoundation-3S2DJXJTCVIXTDK35ZW005PV9.pcm
-
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/XPC-AO5RIXWIBN8CQTXED8PDIEWNU.pcm
 
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/CoreFoundation-3S2DJXJTCVIXTDK35ZW005PV9.pcm
+
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/os-A1LKYS1JGO1S9FO7BIHYMOKLG.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/IOKit-9MXRJQ0GHK71G40SWL4XOQQC4.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/CFNetwork-6ERMUA21JDPQU4JN906GV11MA.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/CoreAudioTypes-DKONWU2FRATCH5EFVDP29N2T3.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/Security-8XE5FUX6P0XRQ6YUDOCTLKXGI.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/ColorSync-AOO6VJV58NB0BMBEYJKQ3J49W.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/IOKit-9MXRJQ0GHK71G40SWL4XOQQC4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/CoreAudioTypes-DKONWU2FRATCH5EFVDP29N2T3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/CFNetwork-6ERMUA21JDPQU4JN906GV11MA.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/DiskArbitration-REWVZX551R66O79HBH16GNQ6.pcm
 
@@ -278,45 +278,45 @@ SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/CoreServices-4DQG5B3MY804PIXFCVEO2BUAI.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/ImageIO-D77NSMHANMBBDY5XEROX15GX5.pcm
-
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/CoreText-2GF3L3CAO4ZBEDD7Y6SK0QVG4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/ImageIO-D77NSMHANMBBDY5XEROX15GX5.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/Foundation-7NCP88FKQWFCWQ1WRLPMRGD8G.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/CoreData-31H6UXEDIYLEM3Z4JFCX8YKQM.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/Accessibility-27GHBIDCSLEP9Z1880184ZIQR.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/OSLog-9Z9GR1LC2KYB6TOQPMTOUR4L5.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/DataDetection-7VKH579P5GPZSD1MQFX7CRVBE.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/CoreAudio-4FROFSK3FMFLYH2SDQD6PD0DJ.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/Symbols-6SPXFD6KVC4SCZYTXZSUNR6AA.pcm
-
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/IOSurface-1YAOUWQ08LPKY5U0DV0XYL3M1.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/ApplicationServices-5LK5V3D4NX4RO4D89Q5VWV09Q.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/CoreTransferable-4LWTW6FAGQ7OHD0FOP1MIPH6U.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/ApplicationServices-5LK5V3D4NX4RO4D89Q5VWV09Q.pcm
-
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/UniformTypeIdentifiers-6L46DNECMOLK0FJLO0P2E5960.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/CoreData-31H6UXEDIYLEM3Z4JFCX8YKQM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/IOSurface-1YAOUWQ08LPKY5U0DV0XYL3M1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/DataDetection-7VKH579P5GPZSD1MQFX7CRVBE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/QuickLook-QQ51J7GIQLUE9BXAZY9OCI61.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/CoreAudio-4FROFSK3FMFLYH2SDQD6PD0DJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/Accessibility-27GHBIDCSLEP9Z1880184ZIQR.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/Metal-EZEA7FAHJB6SL4RZV2EVUNFK1.pcm
 
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/Symbols-6SPXFD6KVC4SCZYTXZSUNR6AA.pcm
+
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/OpenGL-6JQ061R404YT29GB06ZRJ6TS0.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/QuickLook-QQ51J7GIQLUE9BXAZY9OCI61.pcm
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/OSLog-9Z9GR1LC2KYB6TOQPMTOUR4L5.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/CoreVideo-AEHA5OUHEBG4ER8KHIMUH2ZX3.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/CoreMedia-2OPF62DRAMGCF8EQLV7KV6I8K.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/QuartzCore-7HUB4G0SHCK6XY8N8YAT6539F.pcm
-
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/CoreImage-5FZW1H63G863JNE5DS9HA44YR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/QuartzCore-7HUB4G0SHCK6XY8N8YAT6539F.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/SwiftUICore-4KLRJ42FPZK8XL3IPHONO9INN.pcm
 
@@ -326,9 +326,9 @@ SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/SwiftUI-5BIQ0LVP5GWCBZZ319ZPW2663.pcm
 
-SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/PDFKit-E9HHHW0USTFLST3Z8JTYRS1VU.pcm
-
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/ImageCaptureCore-BDE55OLYWNWXB6NOHNT28EF0G.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/PDFKit-E9HHHW0USTFLST3Z8JTYRS1VU.pcm
 
 SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules/QuickLookUI-BGU9JYFTVYHJPABG4XFPPSMTK.pcm
 
@@ -391,15 +391,15 @@ Ld /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/bui
     cd /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture
     /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-macos26.0 -isysroot /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Products/Debug -F/Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Products/Debug -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/../Frameworks -rdynamic -Xlinker -no_deduplicate -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Intermediates.noindex/ShellCapture.build/Debug/ShellCaptureMac.build/ShellCaptureMac-DebugDylibPath-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Intermediates.noindex/ShellCapture.build/Debug/ShellCaptureMac.build/ShellCaptureMac-DebugDylibInstallName-normal-arm64.txt -Xlinker -filelist -Xlinker /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Intermediates.noindex/ShellCapture.build/Debug/ShellCaptureMac.build/ShellCaptureMac-ExecutorLinkFileList-normal-arm64.txt /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Products/Debug/ShellCaptureMac.app/Contents/MacOS/ShellCaptureMac.debug.dylib -Xlinker -no_adhoc_codesign -o /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Products/Debug/ShellCaptureMac.app/Contents/MacOS/ShellCaptureMac
 
-ExtractAppIntentsMetadata (in target 'ShellCaptureMac' from project 'ShellCapture')
-    cd /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture
-    /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name ShellCaptureMac --sdk-root /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk --xcode-version 27C47 --platform-family macOS --deployment-target 26.0 --bundle-identifier io.github.chethan616.ShellCaptureMac --output /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Products/Debug/ShellCaptureMac.app/Contents/Resources --target-triple arm64-apple-macos26.0 --binary-file /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Products/Debug/ShellCaptureMac.app/Contents/MacOS/ShellCaptureMac --dependency-file /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Intermediates.noindex/ShellCapture.build/Debug/ShellCaptureMac.build/Objects-normal/arm64/ShellCaptureMac_dependency_info.dat --stringsdata-file /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Intermediates.noindex/ShellCapture.build/Debug/ShellCaptureMac.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Intermediates.noindex/ShellCapture.build/Debug/ShellCaptureMac.build/Objects-normal/arm64/ShellCaptureMac.SwiftFileList --metadata-file-list /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Intermediates.noindex/ShellCapture.build/Debug/ShellCaptureMac.build/ShellCaptureMac.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Intermediates.noindex/ShellCapture.build/Debug/ShellCaptureMac.build/ShellCaptureMac.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Intermediates.noindex/ShellCapture.build/Debug/ShellCaptureMac.build/Objects-normal/arm64/ShellCaptureMac.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --no-app-shortcuts-localization
-2026-12-29 04:15:37.180 appintentsmetadataprocessor[2600:11455] Starting App Intents metadata extraction
-2026-12-29 04:15:37.201 appintentsmetadataprocessor[2600:11455] warning: Metadata extraction skipped, no AppIntents.framework dependency found
-
 CopySwiftLibs /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Products/Debug/ShellCaptureMac.app (in target 'ShellCaptureMac' from project 'ShellCapture')
     cd /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture
     builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Products/Debug/ShellCaptureMac.app/Contents/MacOS/ShellCaptureMac.debug.dylib --scan-folder /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Products/Debug/ShellCaptureMac.app/Contents/Frameworks --scan-folder /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Products/Debug/ShellCaptureMac.app/Contents/PlugIns --scan-folder /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Products/Debug/ShellCaptureMac.app/Contents/Library/SystemExtensions --scan-folder /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Products/Debug/ShellCaptureMac.app/Contents/Extensions --platform macosx --toolchain /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Products/Debug/ShellCaptureMac.app/Contents/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Intermediates.noindex/ShellCapture.build/Debug/ShellCaptureMac.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+
+ExtractAppIntentsMetadata (in target 'ShellCaptureMac' from project 'ShellCapture')
+    cd /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture
+    /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name ShellCaptureMac --sdk-root /Applications/Xcode_27.3_Release_Candidate.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk --xcode-version 27C47 --platform-family macOS --deployment-target 26.0 --bundle-identifier io.github.chethan616.ShellCaptureMac --output /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Products/Debug/ShellCaptureMac.app/Contents/Resources --target-triple arm64-apple-macos26.0 --binary-file /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Products/Debug/ShellCaptureMac.app/Contents/MacOS/ShellCaptureMac --dependency-file /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Intermediates.noindex/ShellCapture.build/Debug/ShellCaptureMac.build/Objects-normal/arm64/ShellCaptureMac_dependency_info.dat --stringsdata-file /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Intermediates.noindex/ShellCapture.build/Debug/ShellCaptureMac.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Intermediates.noindex/ShellCapture.build/Debug/ShellCaptureMac.build/Objects-normal/arm64/ShellCaptureMac.SwiftFileList --metadata-file-list /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Intermediates.noindex/ShellCapture.build/Debug/ShellCaptureMac.build/ShellCaptureMac.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Intermediates.noindex/ShellCapture.build/Debug/ShellCaptureMac.build/ShellCaptureMac.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Intermediates.noindex/ShellCapture.build/Debug/ShellCaptureMac.build/Objects-normal/arm64/ShellCaptureMac.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --no-app-shortcuts-localization
+2026-12-29 04:26:07.942 appintentsmetadataprocessor[2585:10949] Starting App Intents metadata extraction
+2026-12-29 04:26:07.959 appintentsmetadataprocessor[2585:10949] warning: Metadata extraction skipped, no AppIntents.framework dependency found
 
 CodeSign /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Products/Debug/ShellCaptureMac.app/Contents/MacOS/ShellCaptureMac.debug.dylib (in target 'ShellCaptureMac' from project 'ShellCapture')
     cd /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture
@@ -438,11 +438,11 @@ RegisterWithLaunchServices /Users/runner/work/liquid-glass-capture/liquid-glass-
     cd /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture
     builtin-lsregisterurl --record-path /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Intermediates.noindex/XCBuildData/registered-launchservices.txt -- /System/Library/Frameworks/CoreServices.framework/Versions/Current/Frameworks/LaunchServices.framework/Versions/Current/Support/lsregister -f -R -trusted /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Products/Debug/ShellCaptureMac.app
 
-PruneExplicitPrecompiledModules /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
-
 PruneExplicitPrecompiledModules /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/SDKExplicitPrecompiledModules
 
 PruneExplicitPrecompiledModules /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
 
 ** BUILD SUCCEEDED **
 
