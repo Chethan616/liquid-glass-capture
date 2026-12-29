@@ -1,0 +1,29 @@
+ProductName:		macOS
+ProductVersion:		27.0.1
+BuildVersion:		26A434
+Xcode 27.3
+Build version 27C47
+assets ok
+⚙️  Generating plists...
+⚙️  Generating project...
+⚙️  Writing project...
+Created project at /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/ShellCapture.xcodeproj
+[06:04:59] build for testing
+** TEST BUILD SUCCEEDED **
+[06:05:50] iphone: iPhone 18 Pro on com.apple.CoreSimulator.SimRuntime.iOS-27-2 (987A98E8-FFF6-4099-8DE3-96899902B19B)
+[iphone-light] Test Case '-[ShellCaptureUITests.ShellUITests testOwnScenes]' passed (200.179 seconds).
+[iphone-light] shots: 12
+[iphone-dark] Test Case '-[ShellCaptureUITests.ShellUITests testOwnScenes]' passed (252.940 seconds).
+[iphone-dark] shots: 12
+[06:19:36] ipad: iPad Pro 11-inch (M5) on com.apple.CoreSimulator.SimRuntime.iOS-27-2 (58659EC1-403E-4F4C-AA09-3F258F5A08B5)
+[ipad-light] Test Case '-[ShellCaptureUITests.ShellUITests testOwnScenes]' passed (367.732 seconds).
+[ipad-light] shots: 18
+[ipad-dark] Test Case '-[ShellCaptureUITests.ShellUITests testOwnScenes]' passed (372.950 seconds).
+[ipad-dark] shots: 18
+[06:41:47] duo: iPhone Duo on com.apple.CoreSimulator.SimRuntime.iOS-27-2-iPhone19-4 (2CCA3E72-AE4F-4D48-BD11-A1AAFEE59135)
+[duo-light] /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/UITests/ShellUITests.swift:54: error: -[ShellCaptureUITests.ShellUITests testOwnScenes] : Failed to terminate io.github.chethan616.ShellCapture:52549: Failed to terminate io.github.chethan616.ShellCapture:0
+[duo-light] Test Case '-[ShellCaptureUITests.ShellUITests testOwnScenes]' failed (319.315 seconds).
+[duo-light] shots: 9
+[duo-dark] Test Case '-[ShellCaptureUITests.ShellUITests testOwnScenes]' passed (259.861 seconds).
+[duo-dark] shots: 12
+[07:02:11] done
