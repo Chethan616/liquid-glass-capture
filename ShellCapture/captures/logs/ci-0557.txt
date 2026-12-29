@@ -1,0 +1,139 @@
+ProductName:		macOS
+ProductVersion:		27.0.1
+BuildVersion:		26A434
+Xcode 27.3
+Build version 27C47
+assets ok
+[05:21:20] mac preview (public)
+[mac] shot pdf-open
+[mac] ok View > Thumbnails
+[mac] shot pdf-thumbnails
+[mac] ok View > Table of Contents
+[mac] shot pdf-contents
+[mac] ok View > Highlights and Notes
+[mac] shot pdf-highlights
+[mac] ok View > Bookmarks
+[mac] shot pdf-bookmarks
+[mac] ok View > Contact Sheet
+[mac] shot pdf-contact-sheet
+[mac] ok View > Hide Sidebar
+[mac] shot pdf-no-sidebar
+[mac] ok View > Thumbnails
+[mac] ok View > Show Markup Toolbar
+[mac] shot pdf-markup
+[mac] ok Tools > Show Inspector
+[mac] shot pdf-inspector
+[mac] ok Tools > Hide Inspector
+[mac] shot pdf-find
+[mac] title click: (hidden)
+[mac] shot pdf-title-menu
+[mac] ok open Preview
+[mac] shot menu-pdf-Preview
+[mac] ok open File
+[mac] shot menu-pdf-File
+[mac] ok open Edit
+[mac] shot menu-pdf-Edit
+[mac] ok open View
+[mac] shot menu-pdf-View
+[mac] ok open Go
+[mac] shot menu-pdf-Go
+[mac] ok open Tools
+[mac] shot menu-pdf-Tools
+[mac] ok open Window
+[mac] shot menu-pdf-Window
+[mac] ok open Help
+[mac] shot menu-pdf-Help
+[mac] dump menus-pdf.json (counts hidden)
+[mac] ok File > Export…
+[mac] shot pdf-export-sheet
+[mac] shot settings-general
+[mac] ok settings Images
+[mac] shot settings-Images
+[mac] ok settings PDF
+[mac] shot settings-PDF
+[mac] shot pdf-narrow
+[mac] shot pdf-dark
+[mac] shot img-open
+[mac] ok View > Show Markup Toolbar
+[mac] shot img-markup
+[mac] FAIL Tools > Adjust Color
+[mac] shot img-adjust-color
+[mac] ok open View
+[mac] shot menu-img-View
+[mac] ok open Tools
+[mac] shot menu-img-Tools
+[mac] dump menus-image.json (counts hidden)
+[mac] shot quicklook-pdf
+[mac] shot quicklook-image
+[mac] done
+[mac] files made (not kept):       37
+⚙️  Generating plists...
+⚙️  Generating project...
+⚙️  Writing project...
+Created project at /Users/runner/work/liquid-glass-capture/liquid-glass-capture/ShellCapture/ShellCapture.xcodeproj
+[05:27:35] build for testing
+** TEST BUILD SUCCEEDED **
+[05:28:23] iphone: iPhone 18 Pro on com.apple.CoreSimulator.SimRuntime.iOS-27-2 (FDE71C15-AFD8-4B9F-93DE-43C48BCA868F)
+[iphone] app: Files com.apple.DocumentsApp
+[iphone] app: Photos com.apple.mobileslideshow
+[iphone] app: Preview com.apple.Preview
+[05:34:22] iphone: sample files placed in On My device
+[iphone] SHOT ok iphone-files-0-launch
+[iphone] STEP ok Browse
+[iphone] STEP ok On My iPhone
+[iphone] SHOT ok iphone-files-1-folder
+[iphone] STEP ok Report-2026
+[iphone] SHOT ok iphone-files-2-portrait
+[iphone] SHOT ok iphone-files-3-portrait-tap
+[iphone] SHOT ok iphone-files-4-landscape
+[iphone] SHOT ok iphone-files-5-landscape-tap
+[iphone] STEP missing Markup
+[iphone] STEP ok Search
+[iphone] SHOT ok iphone-files-7-landscape-find
+[iphone] STEP ok Close
+[iphone] STEP ok More
+[iphone] SHOT ok iphone-files-8-landscape-more
+[iphone] STEP missing Sidebar
+[iphone] STEP missing Show Sidebar
+[iphone] SHOT ok iphone-files-10-portrait-after
+[iphone] Test Case '-[ShellCaptureUITests.ShellUITests testFiles]' passed (262.889 seconds).
+[iphone] SHOT ok iphone-portrait-phone
+[iphone] SHOT ok iphone-portrait-find
+[iphone] SHOT ok iphone-portrait-pencil
+[iphone] SHOT ok iphone-portrait-quicklook
+[iphone] SHOT ok iphone-portrait-sheet
+[iphone] SHOT ok iphone-portrait-popover
+[iphone] SHOT ok iphone-landscape-phone
+[iphone] SHOT ok iphone-landscape-find
+[iphone] SHOT ok iphone-landscape-pencil
+[iphone] SHOT ok iphone-landscape-quicklook
+[iphone] SHOT ok iphone-landscape-sheet
+[iphone] SHOT ok iphone-landscape-popover
+[iphone] Test Case '-[ShellCaptureUITests.ShellUITests testOwnScenes]' passed (193.794 seconds).
+[iphone] SHOT ok iphone-preview-0-launch
+[iphone] STEP missing Browse
+[iphone] STEP missing On My iPhone
+[iphone] STEP ok Back
+[iphone] STEP missing On My iPhone
+[iphone] SHOT ok iphone-preview-1-folder
+[iphone] STEP ok Report-2026
+[iphone] SHOT ok iphone-preview-2-portrait
+[iphone] SHOT ok iphone-preview-3-portrait-tap
+[iphone] SHOT ok iphone-preview-4-landscape
+[iphone] SHOT ok iphone-preview-5-landscape-tap
+[iphone] STEP missing Markup
+[iphone] STEP ok Search
+[iphone] SHOT ok iphone-preview-7-landscape-find
+[iphone] STEP missing Close
+[iphone] STEP missing Done
+[iphone] STEP ok More
+[iphone] SHOT ok iphone-preview-8-landscape-more
+[iphone] STEP missing Sidebar
+[iphone] STEP missing Show Sidebar
+[iphone] SHOT ok iphone-preview-10-portrait-after
+[iphone] Test Case '-[ShellCaptureUITests.ShellUITests testPreview]' passed (108.154 seconds).
+[05:44:58] ipad: iPad Pro 11-inch (M5) on com.apple.CoreSimulator.SimRuntime.iOS-27-2 (9D9A1C2C-870D-46FE-A920-A1DC11B1E378)
+[ipad] app: Files com.apple.DocumentsApp
+[ipad] app: Photos com.apple.mobileslideshow
+[ipad] app: Preview com.apple.Preview
+[05:50:39] ipad: sample files placed in On My device
