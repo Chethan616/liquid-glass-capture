@@ -71,6 +71,9 @@ struct Root: View {
         case "find": FindShell()
         case "pdfkit": PDFShell()
         #if os(iOS)
+        case "phone": PhoneShell()
+        #endif
+        #if os(iOS)
         case "pencil": PencilShell()
         case "quicklook": QuickLookHost()
         #else
@@ -82,8 +85,9 @@ struct Root: View {
 
     func arrange() {
         #if os(iOS)
-        if let ws = UIApplication.shared.connectedScenes.first as? UIWindowScene {
-            let o: UIInterfaceOrientationMask = Args.value("-orient") == "landscape" ? .landscapeRight : .portrait
+        // Orientation is set by the UI test (XCUIDevice); only an explicit -orient asks here.
+        if let want = Args.value("-orient"), let ws = UIApplication.shared.connectedScenes.first as? UIWindowScene {
+            let o: UIInterfaceOrientationMask = want == "landscape" ? .landscapeRight : .portrait
             ws.requestGeometryUpdate(.iOS(interfaceOrientations: o)) { _ in }
         }
         #else
@@ -300,6 +304,54 @@ struct SheetBody: View {
         #endif
     }
 }
+
+// MARK: - Phone layout like Preview on iPhone: top Back / title menu / More, two bottom groups
+
+#if os(iOS)
+struct PhoneShell: View {
+    @State private var path: [Int] = [1]
+    var body: some View {
+        NavigationStack(path: $path) {
+            List { NavigationLink("Report-2026", value: 1) }
+                .navigationTitle("Files")
+                .navigationDestination(for: Int.self) { _ in doc }
+        }
+    }
+
+    var doc: some View {
+        PagesView()
+            .navigationTitle("Report-2026")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbarTitleMenu {
+                Button("Rename…", systemImage: "pencil") {}
+                Button("Duplicate", systemImage: "plus.square.on.square") {}
+                Button("Export…", systemImage: "square.and.arrow.up.on.square") {}
+            }
+            .toolbar {
+                ToolbarItem(placement: .topBarLeading) {
+                    Button {} label: { Label("Sidebar", systemImage: "sidebar.left") }
+                }
+                ToolbarItem(placement: .topBarTrailing) {
+                    Menu {
+                        Button("Go to Page…") {}
+                        Button("Undo") {}
+                    } label: { Label("More", systemImage: "ellipsis") }
+                }
+                ToolbarItemGroup(placement: .bottomBar) {
+                    Button {} label: { Label("Markup", systemImage: "pencil.tip.crop.circle") }
+                    Button {} label: { Label("Fill & Sign", systemImage: "signature") }
+                    Button {} label: { Label("Select", systemImage: "rectangle.dashed") }
+                }
+                ToolbarSpacer(.flexible, placement: .bottomBar)
+                ToolbarItemGroup(placement: .bottomBar) {
+                    Button {} label: { Label("Info", systemImage: "info") }
+                    Button {} label: { Label("Share", systemImage: "square.and.arrow.up") }
+                    Button {} label: { Label("Find", systemImage: "magnifyingglass") }
+                }
+            }
+    }
+}
+#endif
 
 // MARK: - Find bar (system find navigator on a text view)
 

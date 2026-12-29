@@ -6,6 +6,8 @@ on:
       - "ShellCapture/App/**"
       - "ShellCapture/project.yml"
       - "ShellCapture/ci.sh"
+      - "ShellCapture/UITests/**"
+      - "ShellCapture/tools/**"
       - ".github/workflows/shell-capture.yml"
   workflow_dispatch:
 permissions:
@@ -22,7 +24,7 @@ jobs:
       - name: Capture
         run: |
           set -o pipefail
-          bash ShellCapture/ci.sh 2>&1 | tee ci.log
+          MODE=public bash ShellCapture/ci.sh 2>&1 | tee ci.log
       - name: Commit captures
         if: always()
         run: bash ShellCapture/commit.sh
