@@ -11,6 +11,13 @@ final class ShellUITests: XCTestCase {
 
     override func setUp() { continueAfterFailure = true }
 
+    /// Writes the element tree (labels and frames) beside a screenshot, for measuring.
+    func tree(_ app: XCUIApplication, _ name: String, _ dir: String?) {
+        guard let dir, !dir.isEmpty else { return }
+        let url = URL(fileURLWithPath: dir).appendingPathComponent(name + ".txt")
+        try? app.debugDescription.write(to: url, atomically: true, encoding: .utf8)
+    }
+
     func save(_ name: String, _ dir: String?) {
         guard let dir, !dir.isEmpty else { return }
         let url = URL(fileURLWithPath: dir).appendingPathComponent(name + ".png")
@@ -23,8 +30,9 @@ final class ShellUITests: XCTestCase {
 
     /// Taps the first element whose label equals or contains `label`; logs the step.
     @discardableResult
-    func tap(_ app: XCUIApplication, _ label: String, contains: Bool = false, wait: TimeInterval = 5) -> Bool {
-        let pred = contains ? NSPredicate(format: "label CONTAINS[c] %@", label) : NSPredicate(format: "label == %@", label)
+    func tap(_ app: XCUIApplication, _ label: String, contains: Bool = false, wait: TimeInterval = 3) -> Bool {
+        let pred = contains ? NSPredicate(format: "label CONTAINS[c] %@ OR identifier CONTAINS[c] %@", label, label)
+                            : NSPredicate(format: "label == %@", label)
         let el = app.descendants(matching: .any).matching(pred).firstMatch
         if el.waitForExistence(timeout: wait) && el.isHittable {
             el.tap(); print("STEP ok \(label)"); sleep(2); return true
@@ -52,6 +60,34 @@ final class ShellUITests: XCTestCase {
         turn(.portrait)
     }
 
+    /// Taps the first of `labels` found (exact first, then "contains").
+    @discardableResult
+    func tapAny(_ app: XCUIApplication, _ labels: [String], wait: TimeInterval = 2) -> Bool {
+        for l in labels where tap(app, l, wait: wait) { return true }
+        for l in labels where tap(app, l, contains: true, wait: 1) { return true }
+        return false
+    }
+
+    /// One orientation's screens: rest, bars toggled, title menu, More, Markup, find, sidebar.
+    func viewerSet(_ app: XCUIApplication, _ dir: String?, _ p: String) {
+        save("\(p)-1-rest", dir); tree(app, "\(p)-1-rest", dir)
+        tapCentre(app); save("\(p)-2-tap", dir); tapCentre(app)
+        if tap(app, "Report-2026", contains: true, wait: 2) { save("\(p)-3-title-menu", dir); tapCentre(app) }
+        if tapAny(app, ["More", "More Options"]) { save("\(p)-4-more", dir); tapCentre(app) }
+        if tapAny(app, ["Markup", "Show Markup"]) {
+            sleep(1); save("\(p)-5-markup", dir); tree(app, "\(p)-5-markup", dir)
+            if tapAny(app, ["Add", "Add Annotation"]) { save("\(p)-5b-markup-add", dir); tapCentre(app) }
+            _ = tapAny(app, ["Markup", "Done"])
+        }
+        if tapAny(app, ["Search", "Find"]) {
+            sleep(1); app.typeText("budget"); sleep(2); save("\(p)-6-find", dir)
+            _ = tapAny(app, ["Close", "Done", "Cancel"])
+        }
+        if tapAny(app, ["Sidebar", "Show Sidebar", "Thumbnails"]) {
+            save("\(p)-7-sidebar", dir); _ = tapAny(app, ["Sidebar", "Hide Sidebar", "Thumbnails"])
+        }
+    }
+
     /// Opens the sample PDF from a document browser (Files or Preview) and shoots the viewer.
     func openSample(_ app: XCUIApplication, _ dir: String?, _ prefix: String) {
         turn(.portrait)
@@ -60,26 +96,29 @@ final class ShellUITests: XCTestCase {
         tap(app, "Browse")
         let local = tag.contains("ipad") ? "On My iPad" : "On My iPhone"
         if !tap(app, local) { tap(app, "Back"); tap(app, local) }
-        save("\(prefix)-1-folder", dir)
+        save("\(prefix)-0-folder", dir)
         guard tap(app, "Report-2026", contains: true, wait: 8) else { save("\(prefix)-x-nofile", dir); return }
         sleep(4)
-        save("\(prefix)-2-portrait", dir)
-        tapCentre(app); save("\(prefix)-3-portrait-tap", dir); tapCentre(app)
+        viewerSet(app, dir, "\(prefix)-portrait")
         turn(.landscapeLeft); sleep(2)
-        save("\(prefix)-4-landscape", dir)
-        tapCentre(app); save("\(prefix)-5-landscape-tap", dir); tapCentre(app)
-        if tap(app, "Markup") { save("\(prefix)-6-landscape-markup", dir); tap(app, "Markup") || tap(app, "Done") }
-        if tap(app, "Search") || tap(app, "Find") { save("\(prefix)-7-landscape-find", dir); tap(app, "Close") || tap(app, "Done") }
-        if tap(app, "More") { save("\(prefix)-8-landscape-more", dir); tapCentre(app) }
-        if tap(app, "Sidebar") || tap(app, "Show Sidebar") { save("\(prefix)-9-landscape-sidebar", dir) }
-        turn(.portrait); sleep(1)
-        save("\(prefix)-10-portrait-after", dir)
+        viewerSet(app, dir, "\(prefix)-landscape")
+        turn(.portrait)
         app.terminate()
     }
 
+    /// Files opening the sample: the viewer at rest, portrait and landscape, with its element tree.
     func testFiles() {
         guard let dir = env["APPLE_DIR"] else { return }
-        openSample(XCUIApplication(bundleIdentifier: "com.apple.DocumentsApp"), dir, "\(tag)-files")
+        let app = XCUIApplication(bundleIdentifier: "com.apple.DocumentsApp")
+        let p = "\(tag)-files"
+        turn(.portrait); app.launch(); sleep(4)
+        tap(app, "Browse", wait: 3)
+        let local = tag.contains("ipad") ? "On My iPad" : "On My iPhone"
+        if !tap(app, local, wait: 3) { tap(app, "Back", wait: 2); tap(app, local, wait: 3) }
+        guard tap(app, "Report-2026", contains: true, wait: 6) else { save("\(p)-x-nofile", dir); return }
+        sleep(4); save("\(p)-portrait", dir); tree(app, "\(p)-portrait", dir)
+        turn(.landscapeLeft); sleep(2); save("\(p)-landscape", dir); tree(app, "\(p)-landscape", dir)
+        turn(.portrait); app.terminate()
     }
 
     func testPreview() {

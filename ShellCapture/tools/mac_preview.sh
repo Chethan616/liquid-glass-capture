@@ -50,6 +50,11 @@ for p in Images PDF; do se "click button \"$p\" of toolbar 1 of window 1" && log
 keys 'keystroke "w" using command down'
 front; place 700 600; shot pdf-narrow; place
 osascript -e 'tell application "System Events" to tell appearance preferences to set dark mode to true' > /dev/null 2>&1; shot pdf-dark 2
+front; menu View "Thumbnails"; shot pdf-dark-thumbnails
+menu View "Show Markup Toolbar"; shot pdf-dark-markup
+menu Tools "Show Inspector"; shot pdf-dark-inspector 2; menu Tools "Hide Inspector"
+front; keys 'keystroke "f" using command down'; keys 'keystroke "budget"'; keys 'key code 36'; shot pdf-dark-find 2; esc; esc
+front; openmenu View; shot menu-pdf-dark-View 0.6; esc
 osascript -e 'tell application "System Events" to tell appearance preferences to set dark mode to false' > /dev/null 2>&1; sleep 1.5
 open -a Preview "$A/Garden.png"; sleep 4; front; place
 shot img-open
